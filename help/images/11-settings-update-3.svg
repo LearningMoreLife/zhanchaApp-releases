@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 698" width="100%" style="display:block;width:100%;height:auto" role="img" aria-label="App 内检查更新、下载与安装的流程示意" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">
+  <rect x="0" y="0" width="360" height="698" fill="#F7F4EE"/>
+
+  <text x="20" y="28" font-size="14" font-weight="600" fill="#2B2A28">App 内更新：检查、下载、安装</text>
+  <text x="20" y="50" font-size="12" fill="#6F6B63">以当前 v2.7.5 为例，发现新版本 v2.8.0</text>
+
+  <!-- ① 发现新版本 -->
+  <rect x="20" y="66" width="320" height="124" rx="14" fill="#FFFFFF" stroke="#DAD4C7"/>
+  <text x="32" y="88" font-size="12" font-weight="600" fill="#2F6B5F">① 发现新版本</text>
+  <text x="32" y="110" font-size="14" font-weight="600" fill="#2B2A28">发现新版本 v2.8.0</text>
+  <text x="32" y="129" font-size="12" fill="#6F6B63">安装包 18.6 MB，记录和数据都会保留</text>
+  <rect x="32" y="144" width="56" height="34" rx="9" fill="#F6F3EC" stroke="#DAD4C7"/>
+  <text x="60" y="166" font-size="13" fill="#2B2A28" text-anchor="middle">稍后</text>
+  <rect x="96" y="144" width="116" height="34" rx="9" fill="#F6F3EC" stroke="#DAD4C7"/>
+  <text x="154" y="166" font-size="13" fill="#2B2A28" text-anchor="middle">跳过此版本</text>
+  <rect x="220" y="144" width="108" height="34" rx="9" fill="#2F6B5F"/>
+  <text x="274" y="166" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">更新</text>
+
+  <!-- 箭头：点更新 -->
+  <line x1="40" y1="194" x2="40" y2="232" stroke="#2F6B5F" stroke-width="2"/>
+  <polygon points="34,232 46,232 40,240" fill="#2F6B5F"/>
+  <text x="54" y="222" font-size="12" fill="#2F6B5F">点「更新」，先同意通知权限</text>
+
+  <!-- ② 下载更新 -->
+  <rect x="20" y="240" width="320" height="172" rx="14" fill="#FFFFFF" stroke="#DAD4C7"/>
+  <text x="32" y="262" font-size="12" font-weight="600" fill="#2F6B5F">② 下载更新</text>
+  <text x="32" y="286" font-size="14" font-weight="600" fill="#2B2A28">更新到 v2.8.0</text>
+  <text x="32" y="310" font-size="13" fill="#2B2A28">正在下载新版本</text>
+  <text x="328" y="310" font-size="13" font-weight="700" fill="#2F6B5F" text-anchor="end">62%</text>
+  <rect x="32" y="322" width="296" height="8" rx="4" fill="#EFECE5"/>
+  <rect x="32" y="322" width="184" height="8" rx="4" fill="#2F6B5F"/>
+  <text x="32" y="348" font-size="12" fill="#6F6B63">按 Home 键切走，下载会继续</text>
+  <rect x="32" y="360" width="96" height="32" rx="9" fill="#F6F3EC" stroke="#DAD4C7"/>
+  <text x="80" y="381" font-size="13" fill="#2B2A28" text-anchor="middle">取消下载</text>
+
+  <!-- 箭头：下载完成 -->
+  <line x1="40" y1="416" x2="40" y2="452" stroke="#2F6B5F" stroke-width="2"/>
+  <polygon points="34,452 46,452 40,460" fill="#2F6B5F"/>
+
+  <!-- ③ 安装 -->
+  <rect x="20" y="460" width="320" height="126" rx="14" fill="#E8F2EE" stroke="#B8DCC5"/>
+  <text x="32" y="482" font-size="12" font-weight="600" fill="#2F6B5F">③ 安装</text>
+  <text x="32" y="506" font-size="14" font-weight="600" fill="#2B2A28">下载完成</text>
+  <text x="32" y="525" font-size="12" fill="#6F6B63">安装过程中应用会自动关闭，记录和数据都不会丢。</text>
+  <rect x="32" y="538" width="104" height="34" rx="10" fill="#2F6B5F"/>
+  <text x="84" y="560" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">安装</text>
+
+  <!-- 权限提示 -->
+  <rect x="20" y="598" width="320" height="46" rx="10" fill="#FFF3DE"/>
+  <text x="32" y="617" font-size="12" fill="#8A5A00">若弹出「还需要一步」：点「去设置」</text>
+  <text x="32" y="636" font-size="12" fill="#8A5A00">打开「安装未知应用」开关，回到 App 再点「安装」</text>
+
+  <!-- 失败提示 -->
+  <rect x="20" y="654" width="320" height="30" rx="10" fill="#F1EDE3"/>
+  <text x="180" y="673" font-size="12" fill="#4A463F" text-anchor="middle">下载失败：点「重试」或「在浏览器打开下载页」</text>
+</svg>

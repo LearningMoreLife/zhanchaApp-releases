@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420" width="100%" style="display:block;width:100%;height:auto" role="img" aria-label="外观与显示页的主题与字号设置示意" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">
+  <rect x="0" y="0" width="360" height="420" fill="#F7F4EE"/>
+
+  <text x="20" y="28" font-size="14" font-weight="600" fill="#2B2A28">外观与显示：主题三选一，字号开关默认关</text>
+  <text x="20" y="50" font-size="12" fill="#6F6B63">点完立刻生效，返回后设置页那行的副标题也跟着变</text>
+
+  <!-- 页面外框 -->
+  <rect x="20" y="62" width="320" height="282" rx="20" fill="#FFFFFF" stroke="#DAD4C7" stroke-width="1.2"/>
+
+  <!-- 顶栏 -->
+  <text x="36" y="94" font-size="15" font-weight="600" fill="#2B2A28">外观与显示</text>
+  <line x1="20" y1="106" x2="340" y2="106" stroke="#ECE7DB"/>
+
+  <!-- 主题 -->
+  <text x="36" y="130" font-size="12" fill="#6F6B63">主题</text>
+  <rect x="36" y="140" width="288" height="40" rx="10" fill="#EFECE5" stroke="#E0DACD"/>
+  <text x="84" y="165" font-size="13" fill="#2B2A28" text-anchor="middle">明亮</text>
+  <text x="180" y="165" font-size="13" fill="#2B2A28" text-anchor="middle">暗黑</text>
+  <rect x="228" y="144" width="93" height="32" rx="8" fill="#2F6B5F"/>
+  <text x="274.5" y="165" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">跟随系统</text>
+
+  <!-- 文字 -->
+  <text x="36" y="210" font-size="12" fill="#6F6B63">文字</text>
+  <rect x="36" y="220" width="288" height="74" rx="12" fill="#FFFFFF" stroke="#E4DED1"/>
+
+  <text x="48" y="246" font-size="13.5" fill="#2B2A28">跟随系统字体大小</text>
+  <text x="48" y="264" font-size="12" fill="#6F6B63">关掉后，系统的「大字模式」不会改变</text>
+  <text x="48" y="281" font-size="12" fill="#6F6B63">本应用的文字和按钮大小</text>
+  <rect x="284" y="229" width="36" height="20" rx="10" fill="#D8D2C5"/>
+  <circle cx="294" cy="239" r="7" fill="#FFFFFF"/>
+
+  <text x="180" y="324" font-size="12" fill="#2F6B5F" text-anchor="middle">当前：跟随系统 · 字号固定</text>
+
+  <!-- 编号标记 -->
+  <circle cx="14" cy="160" r="9" fill="#C0703A"/><text x="14" y="164" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <circle cx="14" cy="257" r="9" fill="#C0703A"/><text x="14" y="261" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+
+  <!-- 图例 -->
+  <circle cx="28" cy="376" r="8" fill="#C0703A"/><text x="28" y="380" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="42" y="380" font-size="12" fill="#4A463F">主题：明亮、暗黑、跟随系统，默认跟随系统</text>
+  <circle cx="28" cy="398" r="8" fill="#C0703A"/><text x="28" y="402" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="42" y="402" font-size="12" fill="#4A463F">字号开关默认关，打开后才跟着手机字号走</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 544" width="100%" role="img" aria-label="占察记录列表：搜索、月份、事件、排序、标签筛选和每条记录的信息" style="display:block;font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="360" height="544" fill="#F7F4EE"/>
+
+  <text x="18" y="26" font-size="13" font-weight="700" fill="#2B2A28">「占察记录」列表：筛选、排序和每条记录</text>
+
+  <rect x="16" y="40" width="328" height="444" rx="14" fill="#FFFDF9" stroke="#D8D2C6" stroke-width="1.5"/>
+  <text x="30" y="67" font-size="14" font-weight="700" fill="#2B2A28">占察记录</text>
+  <text x="330" y="67" font-size="12.5" font-weight="700" fill="#2F6B5F" text-anchor="end">操作</text>
+  <line x1="16" y1="80" x2="344" y2="80" stroke="#E6DFD2" stroke-width="1"/>
+
+  <!-- 搜索 -->
+  <rect x="28" y="90" width="304" height="32" rx="8" fill="#F4EFE5" stroke="#DDD5C6"/>
+  <circle cx="43" cy="104" r="4" fill="none" stroke="#6F6B63" stroke-width="1.5"/>
+  <line x1="46" y1="107" x2="50" y2="111" stroke="#6F6B63" stroke-width="1.5"/>
+  <text x="56" y="110" font-size="12" fill="#6F6B63">搜索问题、备注或轮相</text>
+  <text x="316" y="111" font-size="14" fill="#6F6B63" text-anchor="middle">×</text>
+  <circle cx="338" cy="106" r="9" fill="#C0703A"/>
+  <text x="338" y="110" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+
+  <!-- 月份与事件 -->
+  <rect x="28" y="132" width="118" height="30" rx="8" fill="#FFFFFF" stroke="#DDD5C6"/>
+  <rect x="36" y="141" width="12" height="12" rx="2" fill="none" stroke="#6F6B63" stroke-width="1.4"/>
+  <line x1="36" y1="145" x2="48" y2="145" stroke="#6F6B63" stroke-width="1.4"/>
+  <text x="54" y="152" font-size="12" fill="#2B2A28">2026-12</text>
+  <text x="134" y="153" font-size="13" fill="#6F6B63" text-anchor="middle">×</text>
+  <rect x="154" y="132" width="178" height="30" rx="8" fill="#FFFFFF" stroke="#DDD5C6"/>
+  <text x="166" y="152" font-size="12" fill="#2B2A28">事件：全部 ▾</text>
+  <circle cx="338" cy="147" r="9" fill="#C0703A"/>
+  <text x="338" y="151" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+
+  <!-- 排序 / 标签筛选 / 清空 -->
+  <rect x="28" y="172" width="94" height="28" rx="14" fill="#E7F0EC" stroke="#2F6B5F"/>
+  <text x="75" y="190" font-size="12" font-weight="700" fill="#2F6B5F" text-anchor="middle">时间倒序 ▾</text>
+  <rect x="128" y="172" width="80" height="28" rx="14" fill="#FFFFFF" stroke="#2F6B5F"/>
+  <text x="168" y="190" font-size="12" fill="#2F6B5F" text-anchor="middle">标签筛选</text>
+  <rect x="214" y="172" width="80" height="28" rx="14" fill="#FFFFFF" stroke="#DDD5C6"/>
+  <text x="254" y="190" font-size="12" fill="#6F6B63" text-anchor="middle">清空筛选</text>
+  <circle cx="338" cy="187" r="9" fill="#C0703A"/>
+  <text x="338" y="191" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <line x1="28" y1="210" x2="332" y2="210" stroke="#E6DFD2" stroke-width="1"/>
+
+  <!-- 记录 1 -->
+  <rect x="28" y="220" width="304" height="96" rx="10" fill="#FBF8F2" stroke="#E2DACC"/>
+  <text x="40" y="244" font-size="13" font-weight="700" fill="#2B2A28">下个月工作调动是否顺利</text>
+  <text x="40" y="266" font-size="12" fill="#6F6B63">2026-12-26 · 98 有所求而受苦</text>
+  <rect x="40" y="281" width="13" height="11" rx="2" fill="none" stroke="#2F6B5F" stroke-width="1.5"/>
+  <path d="M40 282 L46.5 282 L46.5 287 L40 287 Z" fill="#2F6B5F" opacity="0.25"/>
+  <text x="58" y="292" font-size="12" fill="#2F6B5F">工作调动</text>
+  <text x="122" y="292" font-size="12" fill="#2F6B5F">#工作</text>
+  <circle cx="256" cy="288" r="4" fill="#C0703A"/>
+  <text x="264" y="292" font-size="12" fill="#C0703A">待验证</text>
+
+  <!-- 记录 2 -->
+  <rect x="28" y="326" width="304" height="92" rx="10" fill="#FBF8F2" stroke="#E2DACC"/>
+  <text x="40" y="350" font-size="13" font-weight="700" fill="#2B2A28">这次考试能否通过</text>
+  <text x="40" y="372" font-size="12" fill="#6F6B63">2026-12-20 · 93 有所求得如意</text>
+  <text x="40" y="398" font-size="12" fill="#6F6B63">无事件</text>
+  <text x="96" y="398" font-size="12" fill="#2F6B5F">#学业</text>
+  <circle cx="270" cy="394" r="4" fill="#2E7D32"/>
+  <text x="278" y="398" font-size="12" fill="#2E7D32">应验</text>
+
+  <!-- 新增按钮 -->
+  <circle cx="314" cy="446" r="18" fill="#2F6B5F"/>
+  <text x="314" y="454" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">+</text>
+
+  <text x="18" y="510" font-size="12" fill="#6F6B63">① 搜问题、备注或轮相　② 月份与事件筛选</text>
+  <text x="18" y="530" font-size="12" fill="#6F6B63">③ 排序、标签筛选、清空筛选　右下角 ＋ 新增记录</text>
+</svg>

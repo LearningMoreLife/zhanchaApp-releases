@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 590" width="100%" role="img" aria-label="事件页卡片菜单有改名与说明、归档、删除事件三项，归档和删除都不删记录" style="display:block;font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="360" height="590" fill="#F7F4EE"/>
+
+  <text x="18" y="26" font-size="13" font-weight="700" fill="#2B2A28">「占察记录」右上角「操作」→「管理事件」</text>
+
+  <!-- 事件页 -->
+  <rect x="16" y="40" width="328" height="252" rx="14" fill="#FFFDF9" stroke="#D8D2C6" stroke-width="1.5"/>
+  <text x="30" y="68" font-size="14" font-weight="700" fill="#2B2A28">事件</text>
+  <line x1="16" y1="80" x2="344" y2="80" stroke="#E6DFD2" stroke-width="1"/>
+
+  <rect x="30" y="92" width="18" height="18" rx="4" fill="#2F6B5F"/>
+  <path d="M34 101 L38 105 L45 96" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="56" y="107" font-size="12.5" fill="#2B2A28">显示已归档</text>
+
+  <rect x="28" y="120" width="304" height="86" rx="10" fill="#FBF8F2" stroke="#E2DACC"/>
+  <text x="40" y="146" font-size="13" font-weight="700" fill="#2B2A28">工作调动</text>
+  <text x="40" y="166" font-size="12" fill="#6F6B63">换岗相关的几次占察</text>
+  <text x="40" y="190" font-size="12" fill="#2F6B5F">查看记录 ›</text>
+  <rect x="288" y="128" width="30" height="28" rx="8" fill="#FFC0CB"/>
+  <text x="303" y="148" font-size="15" font-weight="700" fill="#2B2A28" text-anchor="middle">⋯</text>
+  <circle cx="272" cy="126" r="8" fill="#C0703A"/>
+  <text x="272" y="130" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+
+  <rect x="28" y="216" width="304" height="64" rx="10" fill="#FBF8F2" stroke="#E2DACC"/>
+  <text x="40" y="242" font-size="13" font-weight="700" fill="#6F6B63">旧事项</text>
+  <rect x="96" y="226" width="62" height="22" rx="11" fill="#EFE9DD"/>
+  <text x="127" y="242" font-size="12" fill="#6F6B63" text-anchor="middle">已归档</text>
+  <text x="40" y="266" font-size="12" fill="#6F6B63">归档后仍在筛选里直接列出</text>
+
+  <!-- 菜单 -->
+  <text x="18" y="334" font-size="12" fill="#6F6B63">点卡片右侧</text>
+  <text x="18" y="356" font-size="12" fill="#6F6B63">「⋯」弹出菜单</text>
+  <rect x="168" y="306" width="176" height="112" rx="10" fill="#FFFFFF" stroke="#B9B2A4" stroke-width="1.5"/>
+  <text x="182" y="335" font-size="12.5" fill="#2B2A28">改名与说明</text>
+  <line x1="174" y1="346" x2="338" y2="346" stroke="#E6DFD2" stroke-width="1"/>
+  <text x="182" y="367" font-size="12.5" fill="#2B2A28">归档</text>
+  <line x1="174" y1="378" x2="338" y2="378" stroke="#E6DFD2" stroke-width="1"/>
+  <text x="182" y="400" font-size="12.5" font-weight="700" fill="#A33939">删除事件</text>
+  <circle cx="152" cy="318" r="8" fill="#C0703A"/>
+  <text x="152" y="322" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+
+  <!-- 归档说明 -->
+  <rect x="16" y="436" width="158" height="126" rx="10" fill="#E7F0EC" stroke="#2F6B5F" stroke-width="1.2"/>
+  <text x="28" y="460" font-size="13" font-weight="700" fill="#2F6B5F">归档 ≠ 删除</text>
+  <text x="28" y="484" font-size="12" fill="#2B2A28">· 录入时先收起来</text>
+  <text x="28" y="506" font-size="12" fill="#2B2A28">· 记录和归属不变</text>
+  <text x="28" y="528" font-size="12" fill="#2B2A28">· 「显示已归档」可见</text>
+  <text x="28" y="550" font-size="12" fill="#2B2A28">· 可「取消归档」</text>
+
+  <rect x="186" y="436" width="158" height="126" rx="10" fill="#FFFDF9" stroke="#D8D2C6" stroke-width="1.5"/>
+  <text x="198" y="460" font-size="13" font-weight="700" fill="#A33939">删除事件</text>
+  <text x="198" y="484" font-size="12" fill="#2B2A28">· 记录改为无事件</text>
+  <text x="198" y="506" font-size="12" fill="#2B2A28">· 记录本身保留</text>
+  <text x="198" y="528" font-size="12" fill="#2B2A28">· 确认框会写明</text>
+  <text x="198" y="550" font-size="12" fill="#2B2A28">  「记录会保留」</text>
+
+  <text x="18" y="580" font-size="12" fill="#6F6B63">两种操作都不会删掉占察记录，归档只是收起来。</text>
+</svg>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#faf8f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16181a" media="(prefers-color-scheme: dark)">
+<meta name="description" content="小窗计数：把计数缩成小窗盖在别的应用上，点一下照样加数。">
+<meta name="format-detection" content="telephone=no">
+<title>小窗计数 · 占察计数助手 使用帮助</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='9' fill='none' stroke='%2333636b' stroke-width='1.8'/%3E%3Ccircle cx='12' cy='7.2' r='1.8' fill='%2333636b'/%3E%3Ccircle cx='16.2' cy='14.6' r='1.8' fill='%2333636b'/%3E%3Ccircle cx='7.8' cy='14.6' r='1.8' fill='%2333636b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="page-doc">
+
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+
+    <a class="brand" href="index.html" aria-label="占察计数助手 · 使用帮助 首页">
+      <svg class="brand-mark" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+        <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/>
+        <circle cx="12" cy="7.2" r="1.7" fill="currentColor"/>
+        <circle cx="16.2" cy="14.6" r="1.7" fill="currentColor"/>
+        <circle cx="7.8" cy="14.6" r="1.7" fill="currentColor"/>
+      </svg>
+      <span class="brand-name">占察计数助手</span>
+      <span class="brand-sub">使用帮助</span>
+    </a>
+
+    <details class="m-toc">
+      <summary class="m-toc-btn" aria-label="打开或收起目录">
+        <span class="m-menu" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>目录</span>
+      </summary>
+      <div class="m-toc-panel">
+        <nav aria-label="帮助目录（手机）">
+<a class="toc-home" href="index.html">
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M9.5 3.5 5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            全部目录 · 12 篇
+          </a>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">一</span>上手<span class="tc">01–03</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="01-intro.html"><span class="no">01</span><span class="tt">开始之前</span></a></li>
+              <li><a class="toc-item" href="02-counting.html"><span class="no">02</span><span class="tt">掷轮计数</span></a></li>
+              <li><a class="toc-item" href="03-draft.html"><span class="no">03</span><span class="tt">暂存草稿</span></a></li>
+            </ul>
+          </div>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">二</span>记录与轮相<span class="tc">04–06</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="04-records.html"><span class="no">04</span><span class="tt">占察记录</span></a></li>
+              <li><a class="toc-item" href="05-tags-events.html"><span class="no">05</span><span class="tt">标签与事件</span></a></li>
+              <li><a class="toc-item" href="06-ranges.html"><span class="no">06</span><span class="tt">轮相与范围</span></a></li>
+            </ul>
+          </div>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">三</span>计数与整理<span class="tc">07–10</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="07-n-counter.html"><span class="no">07</span><span class="tt">N 计数器</span></a></li>
+              <li><a class="toc-item" href="08-overlay.html" aria-current="page"><span class="no">08</span><span class="tt">小窗计数</span></a></li>
+              <li><a class="toc-item" href="09-share-export.html"><span class="no">09</span><span class="tt">分享与导出</span></a></li>
+              <li><a class="toc-item" href="10-backup.html"><span class="no">10</span><span class="tt">备份与恢复</span></a></li>
+            </ul>
+          </div>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">四</span>设置与排障<span class="tc">11–12</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="11-settings-update.html"><span class="no">11</span><span class="tt">设置与更新</span></a></li>
+              <li><a class="toc-item" href="12-faq.html"><span class="no">12</span><span class="tt">常见问题</span></a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </details>
+
+    <span class="m-title">小窗计数</span>
+    <a class="m-home-link" href="index.html">首页</a>
+
+    <nav class="top-links" aria-label="站点链接">
+      <a class="top-link" href="index.html">帮助首页</a>
+      <a class="top-dl" href="https://learningmorelife.github.io/zhanchaApp-releases/">下载 App</a>
+    </nav>
+  </div>
+</header>
+
+<div class="doc-layout">
+
+  <aside class="side">
+    <nav class="toc" aria-label="帮助目录（侧栏）">
+<a class="toc-home" href="index.html">
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M9.5 3.5 5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            全部目录
+          </a>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">一</span>上手<span class="tc">01–03</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="01-intro.html"><span class="no">01</span><span class="tt">开始之前</span></a></li>
+              <li><a class="toc-item" href="02-counting.html"><span class="no">02</span><span class="tt">掷轮计数</span></a></li>
+              <li><a class="toc-item" href="03-draft.html"><span class="no">03</span><span class="tt">暂存草稿</span></a></li>
+            </ul>
+          </div>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">二</span>记录与轮相<span class="tc">04–06</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="04-records.html"><span class="no">04</span><span class="tt">占察记录</span></a></li>
+              <li><a class="toc-item" href="05-tags-events.html"><span class="no">05</span><span class="tt">标签与事件</span></a></li>
+              <li><a class="toc-item" href="06-ranges.html"><span class="no">06</span><span class="tt">轮相与范围</span></a></li>
+            </ul>
+          </div>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">三</span>计数与整理<span class="tc">07–10</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="07-n-counter.html"><span class="no">07</span><span class="tt">N 计数器</span></a></li>
+              <li><a class="toc-item" href="08-overlay.html" aria-current="page"><span class="no">08</span><span class="tt">小窗计数</span></a></li>
+              <li><a class="toc-item" href="09-share-export.html"><span class="no">09</span><span class="tt">分享与导出</span></a></li>
+              <li><a class="toc-item" href="10-backup.html"><span class="no">10</span><span class="tt">备份与恢复</span></a></li>
+            </ul>
+          </div>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">四</span>设置与排障<span class="tc">11–12</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="11-settings-update.html"><span class="no">11</span><span class="tt">设置与更新</span></a></li>
+              <li><a class="toc-item" href="12-faq.html"><span class="no">12</span><span class="tt">常见问题</span></a></li>
+            </ul>
+          </div>
+    </nav>
+  </aside>
+
+  <main class="doc-main" id="main">
+    <article class="doc">
+
+      <header class="doc-head">
+        <p class="eyebrow">第 8 篇 · 共 12 篇</p>
+        <h1>小窗计数</h1>
+        <p class="doc-summary">把计数缩成小窗盖在别的应用上，点一下照样加数</p>
+        <p class="doc-meta">
+          <span>约 2 分钟</span>
+          <span>6 个小节</span>
+          <span>配图 3 张</span>
+        </p>
+      </header>
+
+      <div class="prose">
+<p>小窗计数把事项缩成小卡片，盖在别的应用上，点一下就能加数。</p>
+<h2 id="sec-1">从计数页打开</h2>
+<ol class="steps">
+<li>在「N 计数器」列表点开要计数的事项，点顶栏最右边的<strong>「小窗计数」</strong>。</li>
+<li>第一次会弹出「把计数变成小窗」，说明需要「显示在其他应用的上层」权限。</li>
+<li>点<strong>「去开启」</strong>到系统设置里允许「占察计数助手」；点<strong>「先不用」</strong>则什么都不发生。</li>
+<li>允许后返回，小窗开在屏幕右侧，App 自动退到后台；第一次提示「小窗已开启：点一下加数，拖动挪位置」。</li>
+</ol>
+<figure class="figure"><img src="images/08-overlay-1.svg" width="360" height="630" alt="从计数页打开小窗"><figcaption><span class="fig-no">图 1</span>从计数页打开小窗</figcaption></figure>
+<aside class="callout" role="note"><span class="callout-mark" aria-hidden="true">注</span><p>没给权限就返回，底部会提示没有「显示在其他应用的上层」权限，小窗开不起来。</p></aside>
+<h2 id="sec-2">小窗的样子与手势</h2>
+<p>左上事项名，中间当前计数，右上「⋯」。底色跟随 App 的明暗主题；开了「显示目标进度」且设了每日目标时，数字下有细进度线；隐藏事项名后只显示数字。</p>
+<ul class="bullets">
+<li><strong>点一下卡片</strong>：按当前步长加数；达到每日目标时会轻震一下。</li>
+<li><strong>按住拖动</strong>：松手后自动贴到最近的屏幕边缘。</li>
+<li>长按不动再松手仍算一次点击；多指同按或触摸被打断时不计数。</li>
+</ul>
+<figure class="figure"><img src="images/08-overlay-2.svg" width="360" height="560" alt="小窗的点击与拖动"><figcaption><span class="fig-no">图 2</span>小窗的点击与拖动</figcaption></figure>
+<aside class="callout" role="note"><span class="callout-mark" aria-hidden="true">注</span><p>小窗没有加减按钮，要减或清零请点右上角「⋯」。</p></aside>
+<h2 id="sec-3">点「⋯」展开操作条</h2>
+<p>点右上角三个点展开四行操作条；8 秒不操作、拖动卡片或回到 App 都会收起。</p>
+<ol class="steps">
+<li><strong>步长 +1</strong>：点一下切到下一档，按 1、2、5、10、20、108 循环，下一次点击生效。</li>
+<li><strong>清零</strong>：第一下变成「再点一次」，3 秒内再点一下才真正清零，超时变回「清零」。</li>
+<li><strong>回到 App</strong>：把 App 切到前台，小窗先藏起来，没有关掉。</li>
+<li><strong>关闭小窗</strong>：结束小窗，通知栏的「小窗计数」一起收起。</li>
+</ol>
+<figure class="figure"><img src="images/08-overlay-3.svg" width="360" height="500" alt="操作条的四个选项"><figcaption><span class="fig-no">图 3</span>操作条的四个选项</figcaption></figure>
+<h2 id="sec-4">通知栏与回到 App</h2>
+<ul class="bullets">
+<li>小窗开着时，通知栏常驻「小窗计数」通知，内容如「诵经 · 点一下加数」；隐藏事项名时只写「点一下加数」。点通知也能回到 App。</li>
+<li>回到 App 时小窗自动隐藏；再切出去或按 Home 键，它又会出现。</li>
+<li>回 App 看别的事项不会换掉小窗；换事项要进入那一项计数页再点「小窗计数」。</li>
+</ul>
+<h2 id="sec-5">哪些情况会消失</h2>
+<ul class="bullets">
+<li>锁屏或息屏时不显示，亮屏后接着显示。</li>
+<li>系统设置里收回权限，小窗自动关闭。</li>
+<li>小窗计的事项被删除，或用备份覆盖恢复前，小窗自动关闭并收起通知。</li>
+<li>系统清理后台后小窗也会消失，回 App 重新点「小窗计数」即可。</li>
+</ul>
+<h2 id="sec-6">常见小问题</h2>
+<div class="qa"><p class="qa-q"><span class="qa-mark" aria-hidden="true">问</span><span>开了小窗，回到 App 怎么看不到？</span></p><p class="qa-a"><span class="qa-mark qa-mark-a" aria-hidden="true">答</span><span>小窗只在 App 退到后台时出现；回到 App 会自动隐藏，再切出去又会出现。</span></p></div>
+<div class="qa"><p class="qa-q"><span class="qa-mark" aria-hidden="true">问</span><span>想给另一个事项计数，小窗怎么没换？</span></p><p class="qa-a"><span class="qa-mark qa-mark-a" aria-hidden="true">答</span><span>只有主动点「小窗计数」才会换。进入那一项计数页，再点右上角「小窗计数」即可。</span></p></div>
+<div class="qa"><p class="qa-q"><span class="qa-mark" aria-hidden="true">问</span><span>小窗提示计数保存失败怎么办？</span></p><p class="qa-a"><span class="qa-mark qa-mark-a" aria-hidden="true">答</span><span>先点「回到 App」核对数字，以 App 里保存的数为准，需要时再重开小窗。</span></p></div>
+      </div>
+
+      <div class="pager-wrap">
+        <nav class="pager" aria-label="上一篇与下一篇">
+          <a class="pager-link pager-prev" href="07-n-counter.html">
+            <span class="pager-dir">
+              <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M9.5 3.5 5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              上一篇
+            </span>
+            <span class="pager-title">N 计数器</span>
+          </a>
+          <a class="pager-link pager-next" href="09-share-export.html">
+            <span class="pager-dir">
+              下一篇
+              <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M6.5 3.5 11 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="pager-title">分享与导出</span>
+          </a>
+        </nav>
+        <p class="back-home">
+          <a class="link-quiet" href="index.html">查看全部 12 篇目录</a>
+        </p>
+      </div>
+
+    </article>
+  </main>
+
+  <aside class="rail">
+    <nav aria-label="本页目录">
+      <p class="rail-title">本页</p>
+      <ul class="rail-list">
+        <li><a href="#sec-1">从计数页打开</a></li>
+        <li><a href="#sec-2">小窗的样子与手势</a></li>
+        <li><a href="#sec-3">点「⋯」展开操作条</a></li>
+        <li><a href="#sec-4">通知栏与回到 App</a></li>
+        <li><a href="#sec-5">哪些情况会消失</a></li>
+        <li><a href="#sec-6">常见小问题</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="foot-brand">
+      <svg class="brand-mark" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+        <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/>
+        <circle cx="12" cy="7.2" r="1.7" fill="currentColor"/>
+        <circle cx="16.2" cy="14.6" r="1.7" fill="currentColor"/>
+        <circle cx="7.8" cy="14.6" r="1.7" fill="currentColor"/>
+      </svg>
+      占察计数助手 <span>· 使用帮助</span>
+    </p>
+    <a class="foot-dl" href="https://learningmorelife.github.io/zhanchaApp-releases/">
+      <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M9.5 3.5 5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      返回下载页
+    </a>
+    <p class="foot-note">数据只保存在本机 · 无需登录 · 不收集个人信息</p>
+  </div>
+</footer>
+
+</body>
+</html>

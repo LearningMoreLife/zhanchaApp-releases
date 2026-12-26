@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 656" width="100%" style="display:block;width:100%;height:auto" role="img" aria-label="计数详情的月视图与分享计数卡片示意" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">
+  <rect x="0" y="0" width="360" height="656" fill="#F7F4EE"/>
+
+  <text x="20" y="26" font-size="14" font-weight="600" fill="#2B2A28">月视图：按天看计数，点日期可改</text>
+  <text x="20" y="48" font-size="12" fill="#6F6B63">设了每日目标，底部还会多一项「达标」天数</text>
+
+  <!-- 详情页外框 -->
+  <rect x="18" y="58" width="324" height="422" rx="18" fill="#FFFFFF" stroke="#DAD4C7" stroke-width="1.2"/>
+
+  <!-- 顶栏 -->
+  <text x="34" y="86" font-size="15" font-weight="600" fill="#2B2A28">计数详情</text>
+  <line x1="18" y1="98" x2="342" y2="98" stroke="#ECE7DB"/>
+
+  <!-- 总览 -->
+  <text x="34" y="118" font-size="14.5" font-weight="600" fill="#2B2A28">准提咒</text>
+  <text x="34" y="137" font-size="11.5" fill="#6F6B63">总计数</text>
+  <text x="34" y="172" font-size="30" font-weight="600" fill="#2B2A28">3,240</text>
+  <text x="124" y="172" font-size="12" fill="#6F6B63">次</text>
+
+  <rect x="34" y="182" width="118" height="22" rx="11" fill="#F3F0E9"/>
+  <text x="42" y="197" font-size="11.5" fill="#5F5B53">其他计数 1,000 次</text>
+  <rect x="160" y="182" width="88" height="22" rx="11" fill="#F3F0E9"/>
+  <text x="168" y="197" font-size="11.5" fill="#5F5B53">总天数 38 天</text>
+
+  <!-- 月视图卡片 -->
+  <rect x="30" y="212" width="300" height="250" rx="12" fill="#FAF8F3" stroke="#EFEAE0"/>
+  <text x="42" y="234" font-size="13.5" font-weight="600" fill="#2B2A28">月视图</text>
+  <text x="318" y="234" font-size="11.5" fill="#8C877C" text-anchor="end">点日期可改</text>
+
+  <text x="46" y="256" font-size="15" fill="#6F6B63">‹</text>
+  <text x="180" y="256" font-size="13.5" font-weight="600" fill="#2B2A28" text-anchor="middle">2026年12月</text>
+  <text x="314" y="256" font-size="15" fill="#C9C3B6" text-anchor="end">›</text>
+
+  <!-- 星期 -->
+  <text x="60" y="276" font-size="11.5" fill="#8C877C" text-anchor="middle">一</text>
+  <text x="100" y="276" font-size="11.5" fill="#8C877C" text-anchor="middle">二</text>
+  <text x="140" y="276" font-size="11.5" fill="#8C877C" text-anchor="middle">三</text>
+  <text x="180" y="276" font-size="11.5" fill="#8C877C" text-anchor="middle">四</text>
+  <text x="220" y="276" font-size="11.5" fill="#8C877C" text-anchor="middle">五</text>
+  <text x="260" y="276" font-size="11.5" fill="#8C877C" text-anchor="middle">六</text>
+  <text x="300" y="276" font-size="11.5" fill="#8C877C" text-anchor="middle">日</text>
+
+  <!-- 第 1 周：1–6（3 日 108 次、4 日 21 次） -->
+  <text x="100" y="296" font-size="12" fill="#2B2A28" text-anchor="middle">1</text>
+  <text x="140" y="296" font-size="12" fill="#2B2A28" text-anchor="middle">2</text>
+  <rect x="161" y="285" width="38" height="28" rx="7" fill="#2F6B5F" fill-opacity="0.08"/>
+  <text x="180" y="296" font-size="12" fill="#2B2A28" text-anchor="middle">3</text>
+  <text x="180" y="308" font-size="11" fill="#2F6B5F" text-anchor="middle">108次</text>
+  <rect x="201" y="285" width="38" height="28" rx="7" fill="#2F6B5F" fill-opacity="0.08"/>
+  <text x="220" y="296" font-size="12" fill="#2B2A28" text-anchor="middle">4</text>
+  <text x="220" y="308" font-size="11" fill="#2F6B5F" text-anchor="middle">21次</text>
+  <text x="260" y="296" font-size="12" fill="#2B2A28" text-anchor="middle">5</text>
+  <text x="300" y="296" font-size="12" fill="#2B2A28" text-anchor="middle">6</text>
+
+  <!-- 第 2 周：7–13（10 日 108 次） -->
+  <text x="60" y="326" font-size="12" fill="#2B2A28" text-anchor="middle">7</text>
+  <text x="100" y="326" font-size="12" fill="#2B2A28" text-anchor="middle">8</text>
+  <text x="140" y="326" font-size="12" fill="#2B2A28" text-anchor="middle">9</text>
+  <rect x="161" y="315" width="38" height="28" rx="7" fill="#2F6B5F" fill-opacity="0.08"/>
+  <text x="180" y="326" font-size="12" fill="#2B2A28" text-anchor="middle">10</text>
+  <text x="180" y="338" font-size="11" fill="#2F6B5F" text-anchor="middle">108次</text>
+  <text x="220" y="326" font-size="12" fill="#2B2A28" text-anchor="middle">11</text>
+  <text x="260" y="326" font-size="12" fill="#2B2A28" text-anchor="middle">12</text>
+  <text x="300" y="326" font-size="12" fill="#2B2A28" text-anchor="middle">13</text>
+
+  <!-- 第 3 周：14–20（16 日 108 次） -->
+  <text x="60" y="356" font-size="12" fill="#2B2A28" text-anchor="middle">14</text>
+  <text x="100" y="356" font-size="12" fill="#2B2A28" text-anchor="middle">15</text>
+  <rect x="121" y="345" width="38" height="28" rx="7" fill="#2F6B5F" fill-opacity="0.08"/>
+  <text x="140" y="356" font-size="12" fill="#2B2A28" text-anchor="middle">16</text>
+  <text x="140" y="368" font-size="11" fill="#2F6B5F" text-anchor="middle">108次</text>
+  <text x="180" y="356" font-size="12" fill="#2B2A28" text-anchor="middle">17</text>
+  <text x="220" y="356" font-size="12" fill="#2B2A28" text-anchor="middle">18</text>
+  <text x="260" y="356" font-size="12" fill="#2B2A28" text-anchor="middle">19</text>
+  <text x="300" y="356" font-size="12" fill="#2B2A28" text-anchor="middle">20</text>
+
+  <!-- 第 4 周：21–27（23 日 108 次，26 日是今天） -->
+  <text x="60" y="386" font-size="12" fill="#2B2A28" text-anchor="middle">21</text>
+  <text x="100" y="386" font-size="12" fill="#2B2A28" text-anchor="middle">22</text>
+  <rect x="121" y="375" width="38" height="28" rx="7" fill="#2F6B5F" fill-opacity="0.08"/>
+  <text x="140" y="386" font-size="12" fill="#2B2A28" text-anchor="middle">23</text>
+  <text x="140" y="398" font-size="11" fill="#2F6B5F" text-anchor="middle">108次</text>
+  <text x="180" y="386" font-size="12" fill="#2B2A28" text-anchor="middle">24</text>
+  <text x="220" y="386" font-size="12" fill="#2B2A28" text-anchor="middle">25</text>
+  <rect x="241" y="375" width="38" height="28" rx="7" fill="#FFFFFF" stroke="#2F6B5F" stroke-opacity="0.55"/>
+  <text x="260" y="386" font-size="12" font-weight="600" fill="#2F6B5F" text-anchor="middle">26</text>
+  <text x="260" y="398" font-size="11" fill="#2F6B5F" text-anchor="middle">21次</text>
+  <text x="300" y="386" font-size="12" fill="#2B2A28" text-anchor="middle">27</text>
+
+  <!-- 第 5 周：28–31 -->
+  <text x="60" y="416" font-size="12" fill="#2B2A28" text-anchor="middle">28</text>
+  <text x="100" y="416" font-size="12" fill="#2B2A28" text-anchor="middle">29</text>
+  <text x="140" y="416" font-size="12" fill="#2B2A28" text-anchor="middle">30</text>
+  <text x="180" y="416" font-size="12" fill="#2B2A28" text-anchor="middle">31</text>
+
+  <!-- 月统计 -->
+  <text x="42" y="452" font-size="11.5" fill="#5F5B53">本月累计 1,024 次</text>
+  <text x="172" y="452" font-size="11.5" fill="#5F5B53">本月天数 12 天</text>
+  <text x="274" y="452" font-size="11.5" fill="#5F5B53">达标 8 天</text>
+
+  <!-- 指向分享 -->
+  <line x1="180" y1="484" x2="180" y2="498" stroke="#2F6B5F" stroke-width="2"/>
+  <polygon points="174,496 186,496 180,504" fill="#2F6B5F"/>
+  <text x="192" y="495" font-size="11.5" fill="#2F6B5F">从右上角「分享计数」导出</text>
+
+  <!-- 分享卡片示意 -->
+  <rect x="20" y="514" width="172" height="126" rx="12" fill="#FFFFFF" stroke="#DAD4C7" stroke-width="1.2"/>
+  <text x="32" y="536" font-size="13.5" font-weight="700" fill="#2B2A28">今日计数</text>
+  <text x="32" y="553" font-size="11" fill="#8C877C">2026年12月26日 星期六</text>
+  <text x="32" y="580" font-size="12.5" fill="#2B2A28">准提咒：21 次</text>
+  <text x="32" y="602" font-size="12.5" fill="#2B2A28">拜忏：108 次</text>
+  <text x="32" y="624" font-size="11" fill="#8C877C">—— 来自占察计数助手</text>
+
+  <!-- 分享说明 -->
+  <text x="206" y="534" font-size="13.5" font-weight="600" fill="#2B2A28">分享计数</text>
+  <text x="206" y="556" font-size="11.5" fill="#4A463F">单日：一张当天卡片</text>
+  <text x="206" y="576" font-size="11.5" fill="#4A463F">时间段：一张日期表格</text>
+  <text x="206" y="596" font-size="11.5" fill="#4A463F">也能分享或复制纯文本</text>
+  <text x="206" y="616" font-size="11.5" fill="#4A463F">临时计数不参与分享</text>
+  <text x="206" y="636" font-size="11.5" fill="#4A463F">超过 62 天自动按月</text>
+</svg>

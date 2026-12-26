@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#faf8f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16181a" media="(prefers-color-scheme: dark)">
+<meta name="description" content="备份与恢复：把全部数据打包备份到本机或云端，换机时照着恢复。">
+<meta name="format-detection" content="telephone=no">
+<title>备份与恢复 · 占察计数助手 使用帮助</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='9' fill='none' stroke='%2333636b' stroke-width='1.8'/%3E%3Ccircle cx='12' cy='7.2' r='1.8' fill='%2333636b'/%3E%3Ccircle cx='16.2' cy='14.6' r='1.8' fill='%2333636b'/%3E%3Ccircle cx='7.8' cy='14.6' r='1.8' fill='%2333636b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="page-doc">
+
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+
+    <a class="brand" href="index.html" aria-label="占察计数助手 · 使用帮助 首页">
+      <svg class="brand-mark" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+        <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/>
+        <circle cx="12" cy="7.2" r="1.7" fill="currentColor"/>
+        <circle cx="16.2" cy="14.6" r="1.7" fill="currentColor"/>
+        <circle cx="7.8" cy="14.6" r="1.7" fill="currentColor"/>
+      </svg>
+      <span class="brand-name">占察计数助手</span>
+      <span class="brand-sub">使用帮助</span>
+    </a>
+
+    <details class="m-toc">
+      <summary class="m-toc-btn" aria-label="打开或收起目录">
+        <span class="m-menu" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>目录</span>
+      </summary>
+      <div class="m-toc-panel">
+        <nav aria-label="帮助目录（手机）">
+<a class="toc-home" href="index.html">
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M9.5 3.5 5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            全部目录 · 12 篇
+          </a>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">一</span>上手<span class="tc">01–03</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="01-intro.html"><span class="no">01</span><span class="tt">开始之前</span></a></li>
+              <li><a class="toc-item" href="02-counting.html"><span class="no">02</span><span class="tt">掷轮计数</span></a></li>
+              <li><a class="toc-item" href="03-draft.html"><span class="no">03</span><span class="tt">暂存草稿</span></a></li>
+            </ul>
+          </div>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">二</span>记录与轮相<span class="tc">04–06</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="04-records.html"><span class="no">04</span><span class="tt">占察记录</span></a></li>
+              <li><a class="toc-item" href="05-tags-events.html"><span class="no">05</span><span class="tt">标签与事件</span></a></li>
+              <li><a class="toc-item" href="06-ranges.html"><span class="no">06</span><span class="tt">轮相与范围</span></a></li>
+            </ul>
+          </div>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">三</span>计数与整理<span class="tc">07–10</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="07-n-counter.html"><span class="no">07</span><span class="tt">N 计数器</span></a></li>
+              <li><a class="toc-item" href="08-overlay.html"><span class="no">08</span><span class="tt">小窗计数</span></a></li>
+              <li><a class="toc-item" href="09-share-export.html"><span class="no">09</span><span class="tt">分享与导出</span></a></li>
+              <li><a class="toc-item" href="10-backup.html" aria-current="page"><span class="no">10</span><span class="tt">备份与恢复</span></a></li>
+            </ul>
+          </div>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">四</span>设置与排障<span class="tc">11–12</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="11-settings-update.html"><span class="no">11</span><span class="tt">设置与更新</span></a></li>
+              <li><a class="toc-item" href="12-faq.html"><span class="no">12</span><span class="tt">常见问题</span></a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </details>
+
+    <span class="m-title">备份与恢复</span>
+    <a class="m-home-link" href="index.html">首页</a>
+
+    <nav class="top-links" aria-label="站点链接">
+      <a class="top-link" href="index.html">帮助首页</a>
+      <a class="top-dl" href="https://learningmorelife.github.io/zhanchaApp-releases/">下载 App</a>
+    </nav>
+  </div>
+</header>
+
+<div class="doc-layout">
+
+  <aside class="side">
+    <nav class="toc" aria-label="帮助目录（侧栏）">
+<a class="toc-home" href="index.html">
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M9.5 3.5 5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            全部目录
+          </a>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">一</span>上手<span class="tc">01–03</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="01-intro.html"><span class="no">01</span><span class="tt">开始之前</span></a></li>
+              <li><a class="toc-item" href="02-counting.html"><span class="no">02</span><span class="tt">掷轮计数</span></a></li>
+              <li><a class="toc-item" href="03-draft.html"><span class="no">03</span><span class="tt">暂存草稿</span></a></li>
+            </ul>
+          </div>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">二</span>记录与轮相<span class="tc">04–06</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="04-records.html"><span class="no">04</span><span class="tt">占察记录</span></a></li>
+              <li><a class="toc-item" href="05-tags-events.html"><span class="no">05</span><span class="tt">标签与事件</span></a></li>
+              <li><a class="toc-item" href="06-ranges.html"><span class="no">06</span><span class="tt">轮相与范围</span></a></li>
+            </ul>
+          </div>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">三</span>计数与整理<span class="tc">07–10</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="07-n-counter.html"><span class="no">07</span><span class="tt">N 计数器</span></a></li>
+              <li><a class="toc-item" href="08-overlay.html"><span class="no">08</span><span class="tt">小窗计数</span></a></li>
+              <li><a class="toc-item" href="09-share-export.html"><span class="no">09</span><span class="tt">分享与导出</span></a></li>
+              <li><a class="toc-item" href="10-backup.html" aria-current="page"><span class="no">10</span><span class="tt">备份与恢复</span></a></li>
+            </ul>
+          </div>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">四</span>设置与排障<span class="tc">11–12</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="11-settings-update.html"><span class="no">11</span><span class="tt">设置与更新</span></a></li>
+              <li><a class="toc-item" href="12-faq.html"><span class="no">12</span><span class="tt">常见问题</span></a></li>
+            </ul>
+          </div>
+    </nav>
+  </aside>
+
+  <main class="doc-main" id="main">
+    <article class="doc">
+
+      <header class="doc-head">
+        <p class="eyebrow">第 10 篇 · 共 12 篇</p>
+        <h1>备份与恢复</h1>
+        <p class="doc-summary">把全部数据打包备份到本机或云端，换机时照着恢复</p>
+        <p class="doc-meta">
+          <span>约 3 分钟</span>
+          <span>9 个小节</span>
+          <span>配图 3 张</span>
+        </p>
+      </header>
+
+      <div class="prose">
+<p>记录只在手机里。换机、误删或重装前，用「设置」→「备份与恢复」存一份备份。</p>
+<figure class="figure"><img src="images/10-backup-1.svg" width="360" height="774" alt="备份与恢复页的三组功能"><figcaption><span class="fig-no">图 1</span>备份与恢复页的三组功能</figcaption></figure>
+<h2 id="sec-1">备份里有什么</h2>
+<p>一份备份含占察记录、标签、事件、范围、N 计数、草稿和显示设置，存成带时间的 <code>.json</code>，如 <code>zhancha-backup-20261207_143215.json</code>。</p>
+<aside class="callout" role="note"><span class="callout-mark" aria-hidden="true">注</span><p>备份没有加密，问题和备注请自己收好。</p></aside>
+<h2 id="sec-2">备份到本机</h2>
+<p>点<strong>「备份到本机」</strong>，写进 <code>Download/占察备份</code>，提示「已备份到本机：文件名」；放别处就点<strong>「分享备份文件」</strong>走系统分享。</p>
+<h2 id="sec-3">云端备份（WebDAV）</h2>
+<p>备份到坚果云等网盘，先配 WebDAV：</p>
+<ol class="steps">
+<li>点<strong>「配置」</strong>或<strong>「备份到 WebDAV」</strong>。</li>
+<li>点<strong>「填入坚果云地址」</strong>，再填用户名、密码；目录默认 <code>/zhanchaApp</code>。</li>
+<li>点<strong>「测试连接」</strong>，提示「连接成功，目录可用」后<strong>「保存」</strong>。</li>
+</ol>
+<aside class="callout" role="note"><span class="callout-mark" aria-hidden="true">注</span><p>坚果云要填「应用密码」（网页「账户信息」里添加），不是登录密码。</p></aside>
+<p>配好后点那一行就上传。<strong>「修改」</strong>改配置；<strong>「移除 WebDAV 配置」</strong>只删本机连接和云端自动备份，不删云端文件。</p>
+<h2 id="sec-4">自动备份</h2>
+<p>有两个开关和<strong>「备份节奏」</strong>：</p>
+<ul class="bullets">
+<li><strong>「自动备份到本机」</strong>：写进 <code>Download/占察备份</code>，保留 180 天；首次要点<strong>「同意并开启」</strong>。</li>
+<li><strong>「自动备份到 WebDAV」</strong>：传到自己网盘，保留 30 天。</li>
+<li><strong>「备份节奏」</strong>：「每次打开」「每天」「每 3 天」「每周」，默认「每天」，两边共用。</li>
+</ul>
+<p>只在打开 App 和退到后台时检查。失败写「上次失败：原因」并带<strong>「重试」</strong>，云端没传完写「待上传，下次打开 App 时补传」。</p>
+<h2 id="sec-5">恢复：两种方式</h2>
+<p>「恢复数据」里点<strong>「恢复本机备份」</strong>进入列表，列表里还能点<strong>「选择其他位置的文件」</strong>；配过 WebDAV 还能<strong>「从 WebDAV 恢复」</strong>，再二选一：</p>
+<ul class="bullets">
+<li><strong>「覆盖恢复」</strong>：用备份替换全部数据（含计数、范围和设置），回到备份时的样子。</li>
+<li><strong>「只导入记录」</strong>：只把记录、标签和事件并进本机，重复的跳过，标签和事件按名字复用。</li>
+</ul>
+<figure class="figure"><img src="images/10-backup-2.svg" width="360" height="492" alt="覆盖恢复与只导入记录的区别"><figcaption><span class="fig-no">图 2</span>覆盖恢复与只导入记录的区别</figcaption></figure>
+<p>选<strong>「覆盖恢复」</strong>还要点<strong>「覆盖并恢复」</strong>；替换前先存「恢复前副本」进 <code>Download/占察备份</code>，点它就能回到覆盖前。写不进就放应用内（卸载会丢）；都失败要再点<strong>「仍然继续」</strong>才继续。</p>
+<figure class="figure"><img src="images/10-backup-3.svg" width="360" height="462" alt="覆盖恢复的流程"><figcaption><span class="fig-no">图 3</span>覆盖恢复的流程</figcaption></figure>
+<p>完成后点<strong>「回到首页」</strong>；中途失败数据不变。</p>
+<h2 id="sec-6">换机怎么搬</h2>
+<ol class="steps">
+<li>旧手机点<strong>「备份到 WebDAV」</strong>；没配就点<strong>「备份到本机」</strong>再<strong>「分享备份文件」</strong>发走。</li>
+<li>新手机配好同一 WebDAV 点<strong>「从 WebDAV 恢复」</strong>；或把文件放进 <code>Download/占察备份</code> 点<strong>「恢复本机备份」</strong>。</li>
+<li>选中备份，选<strong>「覆盖恢复」</strong>；只想并旧记录选<strong>「只导入记录」</strong>。</li>
+</ol>
+<h2 id="sec-7">重装后找不到旧备份</h2>
+<p>重装或清除数据后，旧备份可能看不见。点<strong>「恢复本机备份」</strong>，在<strong>「看不到以前的备份？」</strong>里：</p>
+<ol class="steps">
+<li>点<strong>「授权访问备份文件夹」</strong>。</li>
+<li>在系统选择器里选中 <code>Download/占察备份</code>，点<strong>「使用此文件夹」</strong>并允许。</li>
+</ol>
+<p>授权后旧备份出现；卸载后需再授权。</p>
+<h2 id="sec-8">CSV 不是完整备份</h2>
+<p>记录列表「操作」→「导出记录」的 CSV 只有占察记录，不含计数、范围和设置。详见「分享与导出」篇。</p>
+<h2 id="sec-9">常见小问题</h2>
+<div class="qa"><p class="qa-q"><span class="qa-mark" aria-hidden="true">问</span><span>坚果云提示「用户名或密码不对」？</span></p><p class="qa-a"><span class="qa-mark qa-mark-a" aria-hidden="true">答</span><span>填应用密码，不是登录密码。</span></p></div>
+<div class="qa"><p class="qa-q"><span class="qa-mark" aria-hidden="true">问</span><span>只导入会删掉原有记录吗？</span></p><p class="qa-a"><span class="qa-mark qa-mark-a" aria-hidden="true">答</span><span>不会，只追加，重复的跳过。</span></p></div>
+      </div>
+
+      <div class="pager-wrap">
+        <nav class="pager" aria-label="上一篇与下一篇">
+          <a class="pager-link pager-prev" href="09-share-export.html">
+            <span class="pager-dir">
+              <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M9.5 3.5 5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              上一篇
+            </span>
+            <span class="pager-title">分享与导出</span>
+          </a>
+          <a class="pager-link pager-next" href="11-settings-update.html">
+            <span class="pager-dir">
+              下一篇
+              <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M6.5 3.5 11 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="pager-title">设置与更新</span>
+          </a>
+        </nav>
+        <p class="back-home">
+          <a class="link-quiet" href="index.html">查看全部 12 篇目录</a>
+        </p>
+      </div>
+
+    </article>
+  </main>
+
+  <aside class="rail">
+    <nav aria-label="本页目录">
+      <p class="rail-title">本页</p>
+      <ul class="rail-list">
+        <li><a href="#sec-1">备份里有什么</a></li>
+        <li><a href="#sec-2">备份到本机</a></li>
+        <li><a href="#sec-3">云端备份（WebDAV）</a></li>
+        <li><a href="#sec-4">自动备份</a></li>
+        <li><a href="#sec-5">恢复：两种方式</a></li>
+        <li><a href="#sec-6">换机怎么搬</a></li>
+        <li><a href="#sec-7">重装后找不到旧备份</a></li>
+        <li><a href="#sec-8">CSV 不是完整备份</a></li>
+        <li><a href="#sec-9">常见小问题</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="foot-brand">
+      <svg class="brand-mark" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+        <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/>
+        <circle cx="12" cy="7.2" r="1.7" fill="currentColor"/>
+        <circle cx="16.2" cy="14.6" r="1.7" fill="currentColor"/>
+        <circle cx="7.8" cy="14.6" r="1.7" fill="currentColor"/>
+      </svg>
+      占察计数助手 <span>· 使用帮助</span>
+    </p>
+    <a class="foot-dl" href="https://learningmorelife.github.io/zhanchaApp-releases/">
+      <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M9.5 3.5 5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      返回下载页
+    </a>
+    <p class="foot-note">数据只保存在本机 · 无需登录 · 不收集个人信息</p>
+  </div>
+</footer>
+
+</body>
+</html>

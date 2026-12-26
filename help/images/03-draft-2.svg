@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 540" width="100%" role="img" aria-label="首页暂存草稿卡片，点一条继续，点省略号删除并确认" style="display:block;font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="360" height="540" fill="#F7F4EE"/>
+
+  <text x="18" y="26" font-size="13" font-weight="700" fill="#2B2A28">首页的「暂存草稿」卡片</text>
+
+  <!-- 首页卡片 -->
+  <rect x="16" y="40" width="328" height="178" rx="14" fill="#FFFDF9" stroke="#D8D2C6" stroke-width="1.5"/>
+  <text x="30" y="65" font-size="13" font-weight="700" fill="#2B2A28">暂存草稿</text>
+  <text x="94" y="65" font-size="12" fill="#6F6B63">（保存记录后自动删除）</text>
+  <text x="330" y="65" font-size="12" font-weight="700" fill="#2F6B5F" text-anchor="end">全部 4 条 ›</text>
+  <line x1="30" y1="78" x2="330" y2="78" stroke="#E6DFD2" stroke-width="1"/>
+
+  <circle cx="30" cy="102" r="9" fill="#C0703A"/>
+  <text x="30" y="106" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <rect x="44" y="92" width="10" height="15" rx="2" fill="none" stroke="#2F6B5F" stroke-width="1.6"/>
+  <path d="M44 92 L49 96 L54 92" fill="none" stroke="#2F6B5F" stroke-width="1.6"/>
+  <text x="64" y="104" font-size="13" font-weight="700" fill="#2B2A28">下个月工作调动是否顺利</text>
+  <text x="64" y="123" font-size="12" fill="#6F6B63">第 2 把 · 90-98 · 今天 14:32</text>
+  <circle cx="318" cy="104" r="8" fill="#C0703A"/>
+  <text x="318" y="108" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <rect x="292" y="112" width="30" height="26" rx="8" fill="#FFC0CB" opacity="0.75"/>
+  <text x="307" y="131" font-size="15" font-weight="700" fill="#2B2A28" text-anchor="middle">⋯</text>
+  <line x1="30" y1="148" x2="330" y2="148" stroke="#E6DFD2" stroke-width="1"/>
+
+  <rect x="44" y="162" width="10" height="15" rx="2" fill="none" stroke="#2F6B5F" stroke-width="1.6"/>
+  <path d="M44 162 L49 166 L54 162" fill="none" stroke="#2F6B5F" stroke-width="1.6"/>
+  <text x="64" y="174" font-size="13" font-weight="700" fill="#2B2A28">（未填写问题）</text>
+  <text x="64" y="193" font-size="12" fill="#6F6B63">第 1 把 · 未选范围 · 昨天 09:10</text>
+  <text x="307" y="182" font-size="15" font-weight="700" fill="#6F6B63" text-anchor="middle">⋯</text>
+
+  <!-- 两个结果面板 -->
+  <rect x="16" y="236" width="156" height="94" rx="10" fill="#E7F0EC" stroke="#2F6B5F" stroke-width="1.2"/>
+  <text x="28" y="258" font-size="12.5" font-weight="700" fill="#2F6B5F">点一条：回原位继续</text>
+  <text x="28" y="279" font-size="12" fill="#2B2A28">占察计数 · 第 2 把</text>
+  <text x="28" y="298" font-size="12" fill="#2B2A28">25 + 35 + 38 = 98</text>
+  <text x="28" y="317" font-size="12" fill="#2B2A28">范围 90-98，上一把可退</text>
+
+  <rect x="188" y="236" width="156" height="94" rx="10" fill="#FFFDF9" stroke="#D8D2C6" stroke-width="1.5"/>
+  <text x="200" y="258" font-size="12.5" font-weight="700" fill="#2B2A28">点「⋯」：删除</text>
+  <text x="200" y="279" font-size="12" fill="#6F6B63">先弹出确认框，</text>
+  <text x="200" y="298" font-size="12" fill="#6F6B63">确认后才清掉，</text>
+  <text x="200" y="317" font-size="12" fill="#6F6B63">删后提示「已删除草稿」</text>
+
+  <!-- 删除确认 -->
+  <rect x="40" y="352" width="280" height="132" rx="12" fill="#FFFDF9" stroke="#D8D2C6" stroke-width="1.5"/>
+  <circle cx="58" cy="374" r="9" fill="#C0703A"/>
+  <text x="58" y="378" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="72" y="378" font-size="13.5" font-weight="700" fill="#2B2A28">删除这条草稿？</text>
+  <text x="56" y="404" font-size="12" fill="#2B2A28">「下个月工作调动是否顺利」的第 2 把</text>
+  <text x="56" y="424" font-size="12" fill="#2B2A28">现场会被清掉，删除后不能恢复。</text>
+  <text x="212" y="464" font-size="12.5" font-weight="700" fill="#2F6B5F" text-anchor="middle">取消</text>
+  <rect x="236" y="444" width="58" height="30" rx="15" fill="#A33939"/>
+  <text x="265" y="464" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">删除</text>
+
+  <text x="18" y="514" font-size="12" fill="#6F6B63">草稿超过 3 条时，点「全部 N 条 ›」进「暂存草稿」列表页</text>
+</svg>

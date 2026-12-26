@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 426" width="100%" style="display:block;width:100%;height:auto" role="img" aria-label="轮相范围命中提示的四种状态示意" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">
+  <rect x="0" y="0" width="360" height="426" fill="#F7F4EE"/>
+
+  <text x="20" y="28" font-size="14" font-weight="600" fill="#2B2A28">轮相范围命中提示（以范围 90-98 为例）</text>
+  <text x="20" y="50" font-size="12" fill="#6F6B63">设了范围后，状态行按这一把的三掷之和变色</text>
+
+  <!-- 未设范围 / 还没按数字 -->
+  <rect x="20" y="64" width="320" height="62" rx="12" fill="#EFECE5" stroke="#E0DACD"/>
+  <text x="32" y="88" font-size="12" fill="#7A756B">第1把：</text>
+  <text x="76" y="88" font-size="15" font-weight="600" fill="#5F5B53">0+0+0=0</text>
+  <rect x="248" y="72" width="80" height="24" rx="8" fill="#FFFFFF" stroke="#2F6B5F" stroke-opacity="0.5"/>
+  <text x="288" y="88.5" font-size="12" fill="#2F6B5F" text-anchor="middle">范围选择</text>
+  <text x="32" y="112" font-size="12" fill="#6F6B63">没设范围，或还没按数字：不变色，也不显示差值</text>
+
+  <!-- 绿色：在范围内 -->
+  <rect x="20" y="134" width="320" height="62" rx="12" fill="#DCEFE3" stroke="#B8DCC5"/>
+  <text x="32" y="158" font-size="12" fill="#52685C">第2把：</text>
+  <text x="76" y="158" font-size="15" font-weight="600" fill="#23302B">25+35+38=98</text>
+  <rect x="210" y="142" width="118" height="24" rx="8" fill="#FFFFFF" stroke="#2F6B5F" stroke-opacity="0.32"/>
+  <text x="218" y="158" font-size="12" fill="#2F6B5F">90-98</text>
+  <text x="262" y="158" font-size="12" font-weight="600" fill="#1F6B3B">在范围内</text>
+  <text x="32" y="182" font-size="12" fill="#1F5B35">绿色：和正好落在目标里，命中</text>
+
+  <!-- 黄色：还差 -->
+  <rect x="20" y="204" width="320" height="62" rx="12" fill="#FBEBC8" stroke="#EBD39B"/>
+  <text x="32" y="228" font-size="12" fill="#7A6A45">第2把：</text>
+  <text x="76" y="228" font-size="15" font-weight="600" fill="#4A3B17">12+35+38=85</text>
+  <rect x="210" y="212" width="118" height="24" rx="8" fill="#FFFFFF" stroke="#B98A2E" stroke-opacity="0.4"/>
+  <text x="218" y="228" font-size="12" fill="#8A5A00">90-98</text>
+  <text x="262" y="228" font-size="12" font-weight="600" fill="#8A5A00">还差 5</text>
+  <text x="32" y="252" font-size="12" fill="#7A5200">黄色：离下一个目标数还差 5，继续掷还有机会</text>
+
+  <!-- 红色：超出 -->
+  <rect x="20" y="274" width="320" height="62" rx="12" fill="#F8DCDC" stroke="#E9BCBC"/>
+  <text x="32" y="298" font-size="12" fill="#7A5A5A">第2把：</text>
+  <text x="76" y="298" font-size="15" font-weight="600" fill="#3F2222">32+36+38=106</text>
+  <rect x="210" y="282" width="118" height="24" rx="8" fill="#FFFFFF" stroke="#B45B5B" stroke-opacity="0.45"/>
+  <text x="218" y="298" font-size="12" fill="#A33939">90-98</text>
+  <text x="262" y="298" font-size="12" font-weight="600" fill="#A33939">超出 8</text>
+  <text x="32" y="322" font-size="12" fill="#8F2F2F">红色：已超过最大目标数，这一把不会命中</text>
+
+  <!-- 散点目标说明 -->
+  <rect x="20" y="350" width="320" height="64" rx="12" fill="#FFFFFF" stroke="#E4DED1"/>
+  <text x="32" y="371" font-size="12" font-weight="600" fill="#2B2A28">散点范围（如 62,65,85）掷出 63：</text>
+  <text x="32" y="389" font-size="12" fill="#6F6B63">显示「还差 2」（下一个目标 65），不是「超出」；</text>
+  <text x="32" y="407" font-size="12" fill="#6F6B63">高过最大的目标 85 才会变红。</text>
+</svg>

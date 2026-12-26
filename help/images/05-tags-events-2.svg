@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 514" width="100%" role="img" aria-label="选择事件弹窗与新建事件，包含无事件、已归档事件和显示已归档开关" style="display:block;font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="360" height="514" fill="#F7F4EE"/>
+
+  <text x="18" y="26" font-size="13" font-weight="700" fill="#2B2A28">「所属事件」点开就是「选择事件」</text>
+
+  <rect x="16" y="40" width="328" height="268" rx="14" fill="#FFFDF9" stroke="#D8D2C6" stroke-width="1.5"/>
+  <text x="180" y="70" font-size="15" font-weight="700" fill="#2B2A28" text-anchor="middle">选择事件</text>
+
+  <rect x="238" y="82" width="92" height="26" rx="13" fill="#FFFFFF" stroke="#2F6B5F"/>
+  <text x="284" y="100" font-size="12" fill="#2F6B5F" text-anchor="middle">显示已归档</text>
+
+  <!-- 无事件 -->
+  <circle cx="42" cy="134" r="7" fill="none" stroke="#6F6B63" stroke-width="1.8"/>
+  <line x1="37" y1="139" x2="47" y2="129" stroke="#6F6B63" stroke-width="1.8"/>
+  <text x="58" y="139" font-size="12.5" fill="#2B2A28">无事件（取消归属）</text>
+  <text x="322" y="140" font-size="14" font-weight="700" fill="#2F6B5F" text-anchor="middle">✓</text>
+  <line x1="32" y1="152" x2="328" y2="152" stroke="#E6DFD2" stroke-width="1"/>
+
+  <!-- 工作调动 -->
+  <rect x="33" y="163" width="18" height="14" rx="2" fill="none" stroke="#2F6B5F" stroke-width="1.7"/>
+  <path d="M33 165 L42 165 L42 177 L33 177 Z" fill="#2F6B5F" opacity="0.22"/>
+  <text x="60" y="175" font-size="12.5" font-weight="700" fill="#2B2A28">工作调动</text>
+  <circle cx="126" cy="170" r="8" fill="#C0703A"/>
+  <text x="126" y="174" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <line x1="32" y1="188" x2="328" y2="188" stroke="#E6DFD2" stroke-width="1"/>
+
+  <!-- 年度体检 -->
+  <rect x="33" y="199" width="18" height="14" rx="2" fill="none" stroke="#2F6B5F" stroke-width="1.7"/>
+  <path d="M33 201 L42 201 L42 213 L33 213 Z" fill="#2F6B5F" opacity="0.22"/>
+  <text x="60" y="211" font-size="12.5" fill="#2B2A28">年度体检</text>
+  <line x1="32" y1="224" x2="328" y2="224" stroke="#E6DFD2" stroke-width="1"/>
+
+  <!-- 旧事项（已归档） -->
+  <rect x="33" y="235" width="18" height="14" rx="2" fill="none" stroke="#9A9488" stroke-width="1.7"/>
+  <line x1="33" y1="239" x2="51" y2="239" stroke="#9A9488" stroke-width="1.5"/>
+  <text x="60" y="247" font-size="12.5" fill="#9A9488">旧事项</text>
+  <rect x="236" y="232" width="64" height="22" rx="11" fill="#EFE9DD"/>
+  <text x="268" y="247" font-size="12" fill="#6F6B63" text-anchor="middle">已归档</text>
+
+  <!-- 底部按钮 -->
+  <text x="34" y="289" font-size="12.5" font-weight="700" fill="#6F6B63">取消</text>
+  <circle cx="234" cy="284" r="8" fill="#C0703A"/>
+  <text x="234" y="288" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <rect x="250" y="270" width="86" height="32" rx="16" fill="#2F6B5F"/>
+  <text x="293" y="291" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">＋ 新建事件</text>
+
+  <!-- 新建事件 -->
+  <text x="18" y="338" font-size="12.5" font-weight="700" fill="#2B2A28">点「新建事件」后填两项</text>
+  <rect x="16" y="350" width="328" height="126" rx="12" fill="#FFFDF9" stroke="#D8D2C6" stroke-width="1.5"/>
+  <text x="30" y="374" font-size="12" fill="#6F6B63">事件名称（必填）</text>
+  <rect x="30" y="382" width="300" height="32" rx="8" fill="#F4EFE5" stroke="#DDD5C6"/>
+  <text x="40" y="403" font-size="12.5" fill="#2B2A28">工作调动</text>
+  <text x="30" y="432" font-size="12" fill="#6F6B63">说明（可留空）</text>
+  <rect x="30" y="440" width="300" height="26" rx="8" fill="#FFFFFF" stroke="#DDD5C6" stroke-dasharray="4 3"/>
+  <text x="40" y="457" font-size="12" fill="#9A9488">可不填</text>
+
+  <text x="18" y="500" font-size="12" fill="#6F6B63">事件只有名称和说明，没有颜色可设；保存记录后归属才生效。</text>
+</svg>

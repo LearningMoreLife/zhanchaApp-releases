@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 524" width="100%" style="display:block;width:100%;height:auto" role="img" aria-label="三掷怎么记与查看轮相的示意图" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">
+  <rect x="0" y="0" width="360" height="524" fill="#F7F4EE"/>
+
+  <text x="20" y="28" font-size="14" font-weight="600" fill="#2B2A28">三掷怎么记：每掷六枚木轮，每枚三个面</text>
+  <text x="20" y="50" font-size="12" fill="#6F6B63">一组三个数字就是一枚木轮，一组选一个，六组可同时按</text>
+
+  <!-- 同一枚木轮的标注 -->
+  <text x="263" y="102" font-size="12" fill="#2F6B5F" text-anchor="middle">4、5、6 同属一枚木轮，选一个</text>
+  <path d="M186 120 V114 H340 V120" fill="none" stroke="#2F6B5F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 第 1 掷按键示例 -->
+  <rect x="20" y="132" width="50" height="40" rx="8" fill="#FFFFFF" stroke="#E4DED1"/><text x="45" y="158" font-size="16" fill="#3A3833" text-anchor="middle">1</text>
+  <rect x="72" y="132" width="50" height="40" rx="8" fill="#FFFFFF" stroke="#E4DED1"/><text x="97" y="158" font-size="16" fill="#3A3833" text-anchor="middle">2</text>
+  <rect x="124" y="132" width="50" height="40" rx="8" fill="#FFFFFF" stroke="#E4DED1"/><text x="149" y="158" font-size="16" fill="#3A3833" text-anchor="middle">3</text>
+  <rect x="186" y="132" width="50" height="40" rx="8" fill="#FFFFFF" stroke="#E4DED1"/><text x="211" y="158" font-size="16" fill="#3A3833" text-anchor="middle">4</text>
+  <rect x="238" y="132" width="50" height="40" rx="8" fill="#FFFFFF" stroke="#E4DED1"/><text x="263" y="158" font-size="16" fill="#3A3833" text-anchor="middle">5</text>
+  <rect x="290" y="132" width="50" height="40" rx="8" fill="#FFC0CB" stroke="#E3A2AE"/><text x="315" y="158" font-size="16" font-weight="600" fill="#2E7D32" text-anchor="middle">6</text>
+
+  <rect x="20" y="180" width="50" height="40" rx="8" fill="#FFC0CB" stroke="#E3A2AE"/><text x="45" y="206" font-size="16" font-weight="600" fill="#2E7D32" text-anchor="middle">7</text>
+  <rect x="72" y="180" width="50" height="40" rx="8" fill="#FFFFFF" stroke="#E4DED1"/><text x="97" y="206" font-size="16" fill="#3A3833" text-anchor="middle">8</text>
+  <rect x="124" y="180" width="50" height="40" rx="8" fill="#FFFFFF" stroke="#E4DED1"/><text x="149" y="206" font-size="16" fill="#3A3833" text-anchor="middle">9</text>
+  <rect x="186" y="180" width="50" height="40" rx="8" fill="#FFFFFF" stroke="#E4DED1"/><text x="211" y="206" font-size="16" fill="#3A3833" text-anchor="middle">10</text>
+  <rect x="238" y="180" width="50" height="40" rx="8" fill="#FFFFFF" stroke="#E4DED1"/><text x="263" y="206" font-size="16" fill="#3A3833" text-anchor="middle">11</text>
+  <rect x="290" y="180" width="50" height="40" rx="8" fill="#FFC0CB" stroke="#E3A2AE"/><text x="315" y="206" font-size="16" font-weight="600" fill="#2E7D32" text-anchor="middle">12</text>
+
+  <rect x="20" y="228" width="50" height="40" rx="8" fill="#FFFFFF" stroke="#E4DED1"/><text x="45" y="254" font-size="16" fill="#3A3833" text-anchor="middle">13</text>
+  <rect x="72" y="228" width="50" height="40" rx="8" fill="#FFFFFF" stroke="#E4DED1"/><text x="97" y="254" font-size="16" fill="#3A3833" text-anchor="middle">14</text>
+  <rect x="124" y="228" width="50" height="40" rx="8" fill="#FFFFFF" stroke="#E4DED1"/><text x="149" y="254" font-size="16" fill="#3A3833" text-anchor="middle">15</text>
+  <rect x="186" y="228" width="50" height="40" rx="8" fill="#FFFFFF" stroke="#E4DED1"/><text x="211" y="254" font-size="16" fill="#3A3833" text-anchor="middle">16</text>
+  <rect x="238" y="228" width="50" height="40" rx="8" fill="#FFFFFF" stroke="#E4DED1"/><text x="263" y="254" font-size="16" fill="#3A3833" text-anchor="middle">17</text>
+  <rect x="290" y="228" width="50" height="40" rx="8" fill="#FFFFFF" stroke="#E4DED1"/><text x="315" y="254" font-size="16" fill="#3A3833" text-anchor="middle">18</text>
+
+  <!-- 这一掷的和 -->
+  <rect x="70" y="284" width="220" height="36" rx="18" fill="#EEF5F2" stroke="#CFE3DA"/>
+  <text x="180" y="307" font-size="13.5" font-weight="600" fill="#2F6B5F" text-anchor="middle">第1掷 = 6 + 7 + 12 = 25</text>
+
+  <!-- 三掷之和 -->
+  <rect x="20" y="332" width="320" height="56" rx="12" fill="#FFFFFF" stroke="#E4DED1"/>
+  <text x="180" y="358" font-size="18" font-weight="600" fill="#2B2A28" text-anchor="middle">25 + 35 + 38 = 98</text>
+  <text x="180" y="378" font-size="12" fill="#6F6B63" text-anchor="middle">三掷之和就是这一把的轮相号</text>
+
+  <!-- 箭头到查看轮相 -->
+  <line x1="180" y1="392" x2="180" y2="404" stroke="#2F6B5F" stroke-width="2"/>
+  <polygon points="174,402 186,402 180,410" fill="#2F6B5F"/>
+
+  <rect x="105" y="412" width="150" height="38" rx="10" fill="#2F6B5F"/>
+  <text x="180" y="437" font-size="14.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">查看轮相</text>
+
+  <text x="180" y="468" font-size="12" fill="#4A463F" text-anchor="middle">顶栏标题从「占察计数」变成轮相名</text>
+
+  <!-- 提醒 -->
+  <rect x="20" y="478" width="320" height="34" rx="8" fill="#FFF3DE"/>
+  <text x="180" y="500" font-size="12" fill="#8A5A00" text-anchor="middle">改了数字，轮相名会消失，要重新点「查看轮相」</text>
+</svg>

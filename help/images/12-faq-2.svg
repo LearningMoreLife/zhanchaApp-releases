@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 436" width="100%" style="display:block;width:100%;height:auto" role="img" aria-label="常见问题按现象定位的示意图" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">
+  <rect x="0" y="0" width="360" height="436" fill="#F7F4EE"/>
+
+  <text x="20" y="28" font-size="14" font-weight="600" fill="#2B2A28">常见问题去哪找</text>
+  <text x="20" y="48" font-size="12" fill="#6F6B63">按你遇到的情况，对号入座</text>
+
+  <!-- 1 -->
+  <rect x="20" y="64" width="320" height="62" rx="12" fill="#FFFFFF" stroke="#DAD4C7"/>
+  <circle cx="36" cy="86" r="3.5" fill="#C0703A"/>
+  <text x="46" y="90" font-size="12.5" font-weight="600" fill="#2B2A28">微信里点下载没反应</text>
+  <text x="36" y="112" font-size="12" fill="#2F6B5F">→ 点右上角「···」，选「在浏览器打开」</text>
+
+  <!-- 2 -->
+  <rect x="20" y="134" width="320" height="62" rx="12" fill="#FFFFFF" stroke="#DAD4C7"/>
+  <circle cx="36" cy="156" r="3.5" fill="#C0703A"/>
+  <text x="46" y="160" font-size="12.5" font-weight="600" fill="#2B2A28">更新下载失败</text>
+  <text x="36" y="182" font-size="12" fill="#2F6B5F">→ 点「重试」，或到设置页点「在浏览器打开下载页」</text>
+
+  <!-- 3 -->
+  <rect x="20" y="204" width="320" height="62" rx="12" fill="#FFFFFF" stroke="#DAD4C7"/>
+  <circle cx="36" cy="226" r="3.5" fill="#C0703A"/>
+  <text x="46" y="230" font-size="12.5" font-weight="600" fill="#2B2A28">重装后看不到本机备份</text>
+  <text x="36" y="252" font-size="12" fill="#2F6B5F">→ 恢复本机备份 →「授权访问备份文件夹」</text>
+
+  <!-- 4 -->
+  <rect x="20" y="274" width="320" height="78" rx="12" fill="#FFFFFF" stroke="#DAD4C7"/>
+  <circle cx="36" cy="296" r="3.5" fill="#C0703A"/>
+  <text x="46" y="300" font-size="12.5" font-weight="600" fill="#2B2A28">小窗不见了或开不起来</text>
+  <text x="36" y="322" font-size="12" fill="#2F6B5F">→ 计数页点「小窗计数」</text>
+  <text x="36" y="340" font-size="12" fill="#2F6B5F">　 打开「显示在其他应用的上层」</text>
+
+  <!-- 5 -->
+  <rect x="20" y="360" width="320" height="62" rx="12" fill="#FFFFFF" stroke="#DAD4C7"/>
+  <circle cx="36" cy="382" r="3.5" fill="#C0703A"/>
+  <text x="46" y="386" font-size="12.5" font-weight="600" fill="#2B2A28">旧版占察助手的记录要搬过来</text>
+  <text x="36" y="408" font-size="12" fill="#2F6B5F">→ 占察记录 → 操作 → 导入记录 → 旧版占察助手</text>
+</svg>

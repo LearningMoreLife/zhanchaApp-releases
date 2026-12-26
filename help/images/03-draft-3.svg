@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 460" width="100%" role="img" aria-label="异常退出后弹出的继续上次占察提示，以及它与暂存草稿的区别" style="display:block;font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="360" height="460" fill="#F7F4EE"/>
+
+  <text x="18" y="26" font-size="13" font-weight="700" fill="#2B2A28">异常退出后，下次进占察页会先弹窗</text>
+
+  <!-- 弹窗 -->
+  <rect x="20" y="40" width="320" height="196" rx="14" fill="#FFFDF9" stroke="#2B2A28" stroke-width="1.5"/>
+  <text x="180" y="72" font-size="15" font-weight="700" fill="#2B2A28" text-anchor="middle">继续上次占察？</text>
+  <text x="40" y="102" font-size="12.5" fill="#2B2A28">这是软件上次异常退出时自动保留的现场，</text>
+  <text x="40" y="124" font-size="12.5" fill="#2B2A28">不是已保存的草稿，也不是记录。</text>
+  <text x="40" y="146" font-size="12.5" fill="#2B2A28">上次停在第 2 把，问题</text>
+  <text x="40" y="168" font-size="12.5" fill="#2B2A28">「下个月工作调动是否顺利」。</text>
+  <text x="156" y="212" font-size="12.5" font-weight="700" fill="#6F6B63" text-anchor="middle">丢弃</text>
+  <rect x="192" y="192" width="136" height="32" rx="16" fill="#2F6B5F"/>
+  <text x="260" y="213" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">继续上次（第 2 把）</text>
+
+  <!-- 对比卡片 -->
+  <rect x="16" y="256" width="158" height="140" rx="12" fill="#E7F0EC" stroke="#2F6B5F" stroke-width="1.2"/>
+  <text x="28" y="280" font-size="13" font-weight="700" fill="#2F6B5F">暂存草稿</text>
+  <text x="28" y="304" font-size="12" fill="#2B2A28">· 手动点「存草稿」才有</text>
+  <text x="28" y="326" font-size="12" fill="#2B2A28">· 存在首页草稿卡片</text>
+  <text x="28" y="348" font-size="12" fill="#2B2A28">· 可存多条，列表查看</text>
+  <text x="28" y="370" font-size="12" fill="#2B2A28">· 保存成记录后自动删</text>
+
+  <rect x="186" y="256" width="158" height="140" rx="12" fill="#FFFDF9" stroke="#D8D2C6" stroke-width="1.5"/>
+  <text x="198" y="280" font-size="13" font-weight="700" fill="#C0703A">异常退出自动现场</text>
+  <text x="198" y="304" font-size="12" fill="#2B2A28">· 不进首页草稿卡片</text>
+  <text x="198" y="326" font-size="12" fill="#2B2A28">· 只留最近一份</text>
+  <text x="198" y="348" font-size="12" fill="#2B2A28">· 超过 7 天不再提示</text>
+  <text x="198" y="370" font-size="12" fill="#2B2A28">· 点「丢弃」就不用</text>
+
+  <text x="18" y="422" font-size="12" fill="#6F6B63">主动「存草稿」并离开后，自动现场会被清掉，</text>
+  <text x="18" y="442" font-size="12" fill="#6F6B63">下次不会再问「继续上次占察？」。</text>
+</svg>

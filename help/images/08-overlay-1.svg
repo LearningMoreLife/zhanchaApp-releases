@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 630" width="100%" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" role="img" aria-label="从计数页打开小窗：点顶栏最右的小窗计数图标，首次弹出说明并选择去开启或先不用">
+  <rect x="0" y="0" width="360" height="630" fill="#F7F4EE"/>
+  <text x="20" y="28" font-size="14" font-weight="600" fill="#2B2A28">从计数页打开小窗</text>
+  <text x="20" y="50" font-size="12" fill="#6F6B63">计数页顶栏最右边的就是「小窗计数」</text>
+
+  <!-- 计数页示意 -->
+  <rect x="20" y="64" width="320" height="212" rx="20" fill="#FFFFFF" stroke="#DAD4C7" stroke-width="1.2"/>
+  <text x="36" y="96" font-size="15" font-weight="600" fill="#2B2A28">诵经</text>
+  <text x="36" y="112" font-size="11.5" fill="#6F6B63">今天 · 11月19日</text>
+
+  <!-- 屏幕常亮 -->
+  <circle cx="222" cy="89" r="4" fill="none" stroke="#8C877C" stroke-width="1.4"/>
+  <path d="M222 79 V82 M222 96 V99 M212 89 H215 M229 89 H232 M215 82 L217.2 84.2 M226.8 93.8 L229 96 M229 82 L226.8 84.2 M217.2 93.8 L215 96" fill="none" stroke="#8C877C" stroke-width="1.3" stroke-linecap="round"/>
+
+  <!-- 月视图 -->
+  <rect x="255" y="82" width="16" height="15" rx="3" fill="none" stroke="#8C877C" stroke-width="1.4"/>
+  <path d="M259 79 V85 M267 79 V85 M255 88 H271" fill="none" stroke="#8C877C" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- 小窗计数（高亮） -->
+  <rect x="284" y="77" width="30" height="30" rx="9" fill="#FFC0CB" stroke="#E7A3B0"/>
+  <rect x="290" y="83" width="18" height="14" rx="2.5" fill="none" stroke="#2F6B5F" stroke-width="1.6"/>
+  <rect x="299" y="90" width="7" height="5" rx="1" fill="#2F6B5F"/>
+  <text x="299" y="122" font-size="11.5" fill="#2F6B5F" text-anchor="middle">小窗计数</text>
+
+  <!-- 页面内容 -->
+  <text x="36" y="166" font-size="34" font-weight="600" fill="#2B2A28">108</text>
+  <rect x="32" y="190" width="296" height="58" rx="12" fill="#F0EBE5"/>
+  <text x="180" y="225" font-size="14" fill="#3A3833" text-anchor="middle">点击我计数</text>
+
+  <circle cx="323" cy="71" r="9" fill="#C0703A"/>
+  <text x="323" y="75" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+
+  <!-- 箭头 -->
+  <line x1="180" y1="286" x2="180" y2="298" stroke="#2F6B5F" stroke-width="2"/>
+  <polygon points="174,296 186,296 180,304" fill="#2F6B5F"/>
+  <text x="192" y="298" font-size="12" fill="#2F6B5F">第一次点会弹出说明</text>
+
+  <!-- 底部说明弹层 -->
+  <rect x="20" y="316" width="320" height="222" rx="18" fill="#FFFFFF" stroke="#DAD4C7" stroke-width="1.2"/>
+  <rect x="166" y="325" width="28" height="4" rx="2" fill="#DAD4C7"/>
+  <text x="36" y="352" font-size="14.5" font-weight="600" fill="#2B2A28">把计数变成小窗</text>
+  <text x="36" y="376" font-size="12" fill="#6F6B63">开起来以后，这个计数会缩成一枚小窗，盖在你</text>
+  <text x="36" y="393" font-size="12" fill="#6F6B63">正在看的视频、文章上面。点一下照样加数。</text>
+  <text x="36" y="417" font-size="12" fill="#6F6B63">需要在系统里打开「显示在其他应用的上层」。</text>
+  <rect x="36" y="438" width="288" height="38" rx="10" fill="#2F6B5F"/>
+  <text x="180" y="463" font-size="14.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">去开启</text>
+  <text x="180" y="506" font-size="13.5" fill="#2F6B5F" text-anchor="middle">先不用</text>
+  <circle cx="335" cy="457" r="9" fill="#C0703A"/>
+  <text x="335" y="461" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+
+  <!-- 开启后的说明 -->
+  <rect x="20" y="552" width="320" height="62" rx="12" fill="#EEF5F2" stroke="#CFE3DA"/>
+  <text x="34" y="574" font-size="12" font-weight="600" fill="#2F6B5F">点「去开启」并允许后返回：</text>
+  <text x="34" y="592" font-size="11.8" fill="#4A463F">App 自动退到后台，小窗留在桌面上；第一次提示</text>
+  <text x="34" y="607" font-size="11.8" fill="#4A463F">「小窗已开启：点一下加数，拖动挪位置」。</text>
+</svg>

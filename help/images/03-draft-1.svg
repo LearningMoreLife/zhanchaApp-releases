@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 510" width="100%" role="img" aria-label="在占察计数页顶栏点存草稿，草稿出现在首页暂存草稿卡片" style="display:block;font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="360" height="510" fill="#F7F4EE"/>
+
+  <text x="18" y="26" font-size="13" font-weight="700" fill="#2B2A28">占察到一半，先把现场存起来</text>
+
+  <!-- 占察计数页 -->
+  <rect x="16" y="40" width="328" height="192" rx="14" fill="#FFFDF9" stroke="#D8D2C6" stroke-width="1.5"/>
+  <text x="30" y="66" font-size="15" font-weight="700" fill="#2B2A28">占察计数</text>
+  <rect x="196" y="47" width="64" height="28" rx="8" fill="#FFC0CB" opacity="0.75"/>
+  <text x="228" y="66" font-size="13" font-weight="700" fill="#2F6B5F" text-anchor="middle">存草稿</text>
+  <circle cx="192" cy="44" r="9" fill="#C0703A"/>
+  <text x="192" y="48" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <rect x="276" y="47" width="46" height="28" rx="14" fill="#2F6B5F"/>
+  <text x="299" y="66" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">保存</text>
+  <line x1="16" y1="84" x2="344" y2="84" stroke="#E6DFD2" stroke-width="1"/>
+
+  <text x="30" y="108" font-size="12.5" fill="#2B2A28">问题：下个月工作调动是否顺利</text>
+  <text x="30" y="128" font-size="12" fill="#6F6B63">范围：<tspan fill="#2F6B5F" font-weight="700">90-98</tspan>（在范围内）</text>
+  <text x="30" y="150" font-size="12.5" fill="#2B2A28">第 <tspan font-weight="700" fill="#2F6B5F">2</tspan> 把　<tspan font-weight="700">25 + 35 + 38 = 98</tspan></text>
+  <rect x="30" y="164" width="86" height="26" rx="13" fill="#F1ECE1" stroke="#DDD5C6"/>
+  <text x="73" y="181" font-size="12" fill="#6F6B63" text-anchor="middle">第 1 把</text>
+  <rect x="124" y="164" width="86" height="26" rx="13" fill="#E7F0EC" stroke="#2F6B5F"/>
+  <text x="167" y="181" font-size="12" font-weight="700" fill="#2F6B5F" text-anchor="middle">第 2 把</text>
+  <rect x="218" y="164" width="86" height="26" rx="13" fill="#F1ECE1" stroke="#DDD5C6"/>
+  <text x="261" y="181" font-size="12" fill="#6F6B63" text-anchor="middle">第 3 把</text>
+  <text x="30" y="214" font-size="12" fill="#6F6B63">问题、范围、把数、三掷和最近几把一起存下</text>
+
+  <!-- 箭头 -->
+  <line x1="180" y1="236" x2="180" y2="266" stroke="#2F6B5F" stroke-width="2"/>
+  <polygon points="180,274 174,262 186,262" fill="#2F6B5F"/>
+  <circle cx="200" cy="252" r="9" fill="#C0703A"/>
+  <text x="200" y="256" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+
+  <!-- 提示条 -->
+  <rect x="40" y="278" width="280" height="34" rx="17" fill="#2B2A28"/>
+  <text x="180" y="300" font-size="12.5" fill="#FFFFFF" text-anchor="middle">已暂存草稿，下次可从首页继续</text>
+
+  <!-- 箭头 -->
+  <line x1="180" y1="316" x2="180" y2="342" stroke="#2F6B5F" stroke-width="2"/>
+  <polygon points="180,350 174,338 186,338" fill="#2F6B5F"/>
+
+  <!-- 首页卡片 -->
+  <rect x="16" y="356" width="328" height="118" rx="14" fill="#FFFDF9" stroke="#D8D2C6" stroke-width="1.5"/>
+  <circle cx="30" cy="378" r="9" fill="#C0703A"/>
+  <text x="30" y="382" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="46" y="383" font-size="13.5" font-weight="700" fill="#2B2A28">暂存草稿</text>
+  <text x="118" y="383" font-size="12" fill="#6F6B63">（保存记录后自动删除）</text>
+  <line x1="30" y1="396" x2="330" y2="396" stroke="#E6DFD2" stroke-width="1"/>
+  <rect x="34" y="408" width="10" height="15" rx="2" fill="none" stroke="#2F6B5F" stroke-width="1.6"/>
+  <path d="M34 408 L39 412 L44 408" fill="none" stroke="#2F6B5F" stroke-width="1.6"/>
+  <text x="54" y="420" font-size="13" font-weight="700" fill="#2B2A28">下个月工作调动是否顺利</text>
+  <text x="54" y="440" font-size="12" fill="#6F6B63">第 2 把 · 90-98 · 今天 14:32</text>
+  <text x="318" y="426" font-size="16" font-weight="700" fill="#6F6B63" text-anchor="middle">⋯</text>
+
+  <text x="18" y="492" font-size="12" fill="#6F6B63">点卡片回到第 2 把接着掷；再存一次只更新这条</text>
+</svg>

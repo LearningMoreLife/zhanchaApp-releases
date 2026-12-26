@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 552" width="100%" style="display:block;width:100%;height:auto" role="img" aria-label="换手机或重装时先备份再恢复的流程示意" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">
+  <rect x="0" y="0" width="360" height="552" fill="#F7F4EE"/>
+
+  <text x="20" y="28" font-size="14" font-weight="600" fill="#2B2A28">换手机 / 重装：先备份，再恢复</text>
+  <text x="20" y="48" font-size="12" fill="#6F6B63">完整迁移用 .json 备份；只搬记录才用 CSV</text>
+
+  <!-- 第 1 步 -->
+  <circle cx="14" cy="92" r="9" fill="#C0703A"/><text x="14" y="96" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <rect x="20" y="64" width="320" height="118" rx="14" fill="#FFFFFF" stroke="#DAD4C7"/>
+  <rect x="34" y="78" width="58" height="22" rx="11" fill="#2F6B5F"/>
+  <text x="63" y="93" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">旧手机</text>
+  <text x="102" y="94" font-size="12.5" font-weight="600" fill="#2B2A28">设置 → 备份与恢复</text>
+  <circle cx="40" cy="114" r="2.5" fill="#2F6B5F"/>
+  <text x="48" y="118" font-size="12" fill="#3A3833">「备份到本机」存进 Download/占察备份</text>
+  <circle cx="40" cy="136" r="2.5" fill="#2F6B5F"/>
+  <text x="48" y="140" font-size="12" fill="#3A3833">「分享备份文件」存到电脑、网盘</text>
+  <circle cx="40" cy="158" r="2.5" fill="#2F6B5F"/>
+  <text x="48" y="162" font-size="12" fill="#3A3833">「备份到 WebDAV」传到你自己的服务器</text>
+
+  <!-- 箭头 1 -->
+  <line x1="180" y1="186" x2="180" y2="204" stroke="#2F6B5F" stroke-width="2"/>
+  <polygon points="174,202 186,202 180,210" fill="#2F6B5F"/>
+  <text x="192" y="201" font-size="11.5" fill="#2F6B5F">把备份文件带到新手机</text>
+
+  <!-- 第 2 步 -->
+  <circle cx="14" cy="236" r="9" fill="#C0703A"/><text x="14" y="240" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <rect x="20" y="214" width="320" height="94" rx="14" fill="#FFFFFF" stroke="#DAD4C7"/>
+  <rect x="34" y="228" width="58" height="22" rx="11" fill="#2F6B5F"/>
+  <text x="63" y="243" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">新手机</text>
+  <text x="102" y="244" font-size="12.5" font-weight="600" fill="#2B2A28">设置 → 备份与恢复 → 恢复本机备份</text>
+  <circle cx="40" cy="266" r="2.5" fill="#2F6B5F"/>
+  <text x="48" y="270" font-size="12" fill="#3A3833">文件在手机里：点「选择其他位置的文件」</text>
+  <circle cx="40" cy="288" r="2.5" fill="#2F6B5F"/>
+  <text x="48" y="292" font-size="12" fill="#3A3833">文件在 WebDAV：点「从 WebDAV 恢复」</text>
+
+  <!-- 箭头 2 -->
+  <line x1="180" y1="312" x2="180" y2="330" stroke="#2F6B5F" stroke-width="2"/>
+  <polygon points="174,328 186,328 180,336" fill="#2F6B5F"/>
+  <text x="192" y="327" font-size="11.5" fill="#2F6B5F">选中这份备份后</text>
+
+  <!-- 第 3 步 -->
+  <circle cx="14" cy="362" r="9" fill="#C0703A"/><text x="14" y="366" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <rect x="20" y="340" width="320" height="124" rx="14" fill="#EAF3EF" stroke="#CFE3DA"/>
+  <text x="34" y="364" font-size="12.5" font-weight="600" fill="#2F6B5F">选一种恢复方式</text>
+  <text x="34" y="388" font-size="12" fill="#3A3833">「覆盖恢复」：替换本机全部数据，</text>
+  <text x="34" y="406" font-size="12" fill="#3A3833">恢复前会自动留一份当前数据副本。</text>
+  <text x="34" y="430" font-size="12" fill="#3A3833">「只导入记录」：只追加记录、标签和事件，</text>
+  <text x="34" y="448" font-size="12" fill="#3A3833">N 计数、范围和设置不动。</text>
+
+  <!-- 只搬记录 -->
+  <rect x="20" y="478" width="320" height="58" rx="12" fill="#FFF3DE"/>
+  <text x="32" y="501" font-size="12" fill="#8A5A00">只搬占察记录：「导出 CSV 表格」→ 再导入即可，</text>
+  <text x="32" y="520" font-size="12" fill="#8A5A00">但不含 N 计数、范围和设置，不能还原完整 App。</text>
+</svg>

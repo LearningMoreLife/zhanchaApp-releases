@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 560" width="100%" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" role="img" aria-label="小窗的样子与手势：点一下加数，按住拖动贴边，点右上角三个点展开操作条">
+  <rect x="0" y="0" width="360" height="560" fill="#F7F4EE"/>
+  <text x="20" y="28" font-size="14" font-weight="600" fill="#2B2A28">小窗的样子和手势</text>
+  <text x="20" y="50" font-size="12" fill="#6F6B63">整块卡片就是按键：点一下加数，按住拖动挪位置</text>
+
+  <!-- 别的应用示意 -->
+  <rect x="20" y="64" width="320" height="256" rx="18" fill="#EDF1F2" stroke="#D5DEE0"/>
+  <text x="34" y="88" font-size="12" fill="#7A8588">正在看的视频 / 文章</text>
+  <rect x="34" y="102" width="150" height="10" rx="5" fill="#D9E1E3"/>
+  <rect x="34" y="120" width="110" height="10" rx="5" fill="#DFE6E8"/>
+
+  <!-- 松手后贴到左边 -->
+  <rect x="28" y="166" width="76" height="58" rx="16" fill="#FFFFFF" fill-opacity="0.6" stroke="#2F6B5F" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <text x="66" y="199" font-size="11.5" fill="#2F6B5F" text-anchor="middle">松手贴边</text>
+
+  <!-- 拖动箭头 -->
+  <path d="M206 196 H112" fill="none" stroke="#2F6B5F" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <polygon points="114,190 102,196 114,202" fill="#2F6B5F"/>
+  <text x="158" y="186" font-size="12" fill="#2F6B5F" text-anchor="middle">按住拖动</text>
+  <circle cx="128" cy="222" r="9" fill="#C0703A"/>
+  <text x="128" y="226" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+
+  <!-- 小窗卡片 -->
+  <rect x="218" y="128" width="112" height="86" rx="20" fill="#FFFFFF" stroke="#DAD4C7" stroke-width="1.2"/>
+  <text x="230" y="151" font-size="12" fill="#6F6B63">诵经</text>
+  <text x="230" y="183" font-size="22" font-weight="600" fill="#2B2A28">1,080</text>
+  <rect x="230" y="193" width="88" height="4" rx="2" fill="#DCE9E4"/>
+  <rect x="230" y="193" width="62" height="4" rx="2" fill="#2F6B5F"/>
+  <circle cx="308" cy="146" r="1.7" fill="#6F6B63"/>
+  <circle cx="314" cy="146" r="1.7" fill="#6F6B63"/>
+  <circle cx="320" cy="146" r="1.7" fill="#6F6B63"/>
+
+  <circle cx="202" cy="156" r="9" fill="#C0703A"/>
+  <text x="202" y="160" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <circle cx="316" cy="116" r="9" fill="#C0703A"/>
+  <text x="316" y="120" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+
+  <!-- 手势说明 -->
+  <rect x="20" y="336" width="320" height="64" rx="12" fill="#FFFFFF" stroke="#DAD4C7" stroke-width="1.2"/>
+  <circle cx="36" cy="356" r="9" fill="#C0703A"/>
+  <text x="36" y="360" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="52" y="360" font-size="12.5" font-weight="600" fill="#2B2A28">点一下卡片：按当前步长加数</text>
+  <text x="52" y="380" font-size="12" fill="#6F6B63">整块卡片都是按键；达成每日目标时会轻震一下。</text>
+
+  <rect x="20" y="408" width="320" height="64" rx="12" fill="#FFFFFF" stroke="#DAD4C7" stroke-width="1.2"/>
+  <circle cx="36" cy="428" r="9" fill="#C0703A"/>
+  <text x="36" y="432" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="52" y="432" font-size="12.5" font-weight="600" fill="#2B2A28">按住拖动：松手吸到最近的边</text>
+  <text x="52" y="452" font-size="12" fill="#6F6B63">拖动松手贴边；长按不动再松手仍算一次点击。</text>
+
+  <rect x="20" y="480" width="320" height="64" rx="12" fill="#FFFFFF" stroke="#DAD4C7" stroke-width="1.2"/>
+  <circle cx="36" cy="500" r="9" fill="#C0703A"/>
+  <text x="36" y="504" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="52" y="504" font-size="12.5" font-weight="600" fill="#2B2A28">点右上角「⋯」：展开操作条</text>
+  <text x="52" y="524" font-size="12" fill="#6F6B63">有步长、清零、回到 App、关闭小窗。</text>
+</svg>

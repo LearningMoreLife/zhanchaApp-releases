@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 500" width="100%" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" role="img" aria-label="点三个点展开操作条：步长、清零、回到 App、关闭小窗">
+  <rect x="0" y="0" width="360" height="500" fill="#F7F4EE"/>
+  <text x="20" y="28" font-size="14" font-weight="600" fill="#2B2A28">点「⋯」展开操作条</text>
+  <text x="20" y="50" font-size="12" fill="#6F6B63">8 秒不操作自动收起；拖动卡片、回到 App 也会收起</text>
+
+  <!-- 小窗与操作条示意 -->
+  <rect x="20" y="64" width="320" height="178" rx="18" fill="#EDF1F2" stroke="#D5DEE0"/>
+
+  <rect x="32" y="84" width="96" height="72" rx="20" fill="#FFFFFF" stroke="#DAD4C7" stroke-width="1.2"/>
+  <text x="44" y="104" font-size="11.5" fill="#6F6B63">诵经</text>
+  <text x="44" y="132" font-size="20" font-weight="600" fill="#2B2A28">108</text>
+  <circle cx="110" cy="98" r="1.5" fill="#6F6B63"/>
+  <circle cx="115" cy="98" r="1.5" fill="#6F6B63"/>
+  <circle cx="120" cy="98" r="1.5" fill="#6F6B63"/>
+
+  <rect x="140" y="84" width="152" height="144" rx="16" fill="#FFFFFF" stroke="#DAD4C7" stroke-width="1.2"/>
+  <line x1="150" y1="120" x2="282" y2="120" stroke="#EFEAE0"/>
+  <line x1="150" y1="156" x2="282" y2="156" stroke="#EFEAE0"/>
+  <line x1="150" y1="192" x2="282" y2="192" stroke="#EFEAE0"/>
+
+  <!-- 步长 +1 -->
+  <path d="M152 104 L156 96 L160 104 M156 96 V110" fill="none" stroke="#2F6B5F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="170" y="105" font-size="13" font-weight="600" fill="#2B2A28">步长 +1</text>
+  <circle cx="272" cy="102" r="8.5" fill="#C0703A"/>
+  <text x="272" y="106" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+
+  <!-- 清零 -->
+  <circle cx="156" cy="138" r="4.2" fill="none" stroke="#2F6B5F" stroke-width="1.4"/>
+  <line x1="151" y1="138" x2="161" y2="138" stroke="#2F6B5F" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="170" y="141" font-size="13" fill="#2B2A28">清零</text>
+  <circle cx="272" cy="138" r="8.5" fill="#C0703A"/>
+  <text x="272" y="142" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+
+  <!-- 回到 App -->
+  <rect x="151" y="168" width="10" height="10" rx="2" fill="none" stroke="#2F6B5F" stroke-width="1.4"/>
+  <path d="M156 173 H163 M160 170 L163 173 L160 176" fill="none" stroke="#2F6B5F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="170" y="177" font-size="13" fill="#2B2A28">回到 App</text>
+  <circle cx="272" cy="174" r="8.5" fill="#C0703A"/>
+  <text x="272" y="178" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+
+  <!-- 关闭小窗 -->
+  <path d="M152 205 L161 214 M161 205 L152 214" fill="none" stroke="#A33939" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="170" y="213" font-size="13" fill="#A33939">关闭小窗</text>
+  <circle cx="272" cy="210" r="8.5" fill="#C0703A"/>
+  <text x="272" y="214" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+
+  <!-- 四项说明 -->
+  <rect x="20" y="256" width="320" height="158" rx="14" fill="#FFFFFF" stroke="#DAD4C7" stroke-width="1.2"/>
+  <circle cx="34" cy="282" r="9" fill="#C0703A"/>
+  <text x="34" y="286" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="50" y="286" font-size="12" fill="#2B2A28">点一下切到下一档步长，下一次点击生效</text>
+
+  <circle cx="34" cy="314" r="9" fill="#C0703A"/>
+  <text x="34" y="318" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="50" y="318" font-size="12" fill="#2B2A28">第一下变成「再点一次」，3 秒内再点才清零</text>
+
+  <circle cx="34" cy="346" r="9" fill="#C0703A"/>
+  <text x="34" y="350" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="50" y="350" font-size="12" fill="#2B2A28">把 App 切到前台，小窗先藏起来，没有关掉</text>
+
+  <circle cx="34" cy="378" r="9" fill="#C0703A"/>
+  <text x="34" y="382" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="50" y="382" font-size="12" fill="#2B2A28">结束小窗，通知栏的「小窗计数」一起收起</text>
+
+  <!-- 底部提醒 -->
+  <rect x="20" y="426" width="320" height="56" rx="12" fill="#FFF3DE" stroke="#EBD8AF"/>
+  <text x="34" y="448" font-size="12" fill="#8A5A00">步长按 1、2、5、10、20、108 循环；</text>
+  <text x="34" y="467" font-size="12" fill="#8A5A00">清零超过 3 秒没点第二下，会自动变回「清零」。</text>
+</svg>

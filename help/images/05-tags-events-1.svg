@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 430" width="100%" role="img" aria-label="选择标签弹窗：勾选标签、铅笔改名、垃圾桶删除和新建标签" style="display:block;font-family:-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="360" height="430" fill="#F7F4EE"/>
+
+  <text x="18" y="26" font-size="13" font-weight="700" fill="#2B2A28">表单里点「选择 / 管理标签」打开它</text>
+
+  <rect x="16" y="40" width="328" height="286" rx="14" fill="#FFFDF9" stroke="#D8D2C6" stroke-width="1.5"/>
+  <text x="180" y="70" font-size="15" font-weight="700" fill="#2B2A28" text-anchor="middle">选择标签</text>
+  <text x="32" y="94" font-size="12" fill="#6F6B63">可多选；改名和删除会影响所有使用该标签的记录。</text>
+
+  <!-- 第 1 行：已勾选 工作 -->
+  <rect x="36" y="122" width="20" height="20" rx="4" fill="#2F6B5F"/>
+  <path d="M40 132 L44 136 L52 127" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="67" cy="130" r="8" fill="#C0703A"/>
+  <text x="67" y="134" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="82" y="137" font-size="13" font-weight="700" fill="#2B2A28">工作</text>
+  <g transform="translate(0,0)">
+    <path d="M262 135 L273 124 L277 128 L266 139 L261 140 Z" fill="none" stroke="#6F6B63" stroke-width="1.6"/>
+    <line x1="271" y1="126" x2="275" y2="130" stroke="#6F6B63" stroke-width="1.6"/>
+    <rect x="304" y="126" width="12" height="14" rx="2" fill="none" stroke="#A33939" stroke-width="1.6"/>
+    <line x1="302" y1="124" x2="318" y2="124" stroke="#A33939" stroke-width="1.6"/>
+    <line x1="308" y1="122" x2="312" y2="122" stroke="#A33939" stroke-width="1.6"/>
+  </g>
+  <circle cx="246" cy="128" r="8" fill="#C0703A"/>
+  <text x="246" y="132" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <circle cx="288" cy="128" r="8" fill="#C0703A"/>
+  <text x="288" y="132" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <line x1="32" y1="154" x2="328" y2="154" stroke="#E6DFD2" stroke-width="1"/>
+
+  <!-- 第 2 行：未选 学业 -->
+  <rect x="36" y="166" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#B9B2A4" stroke-width="1.5"/>
+  <text x="82" y="181" font-size="13" fill="#2B2A28">学业</text>
+  <g transform="translate(0,44)">
+    <path d="M262 135 L273 124 L277 128 L266 139 L261 140 Z" fill="none" stroke="#6F6B63" stroke-width="1.6"/>
+    <line x1="271" y1="126" x2="275" y2="130" stroke="#6F6B63" stroke-width="1.6"/>
+    <rect x="304" y="126" width="12" height="14" rx="2" fill="none" stroke="#A33939" stroke-width="1.6"/>
+    <line x1="302" y1="124" x2="318" y2="124" stroke="#A33939" stroke-width="1.6"/>
+    <line x1="308" y1="122" x2="312" y2="122" stroke="#A33939" stroke-width="1.6"/>
+  </g>
+  <line x1="32" y1="198" x2="328" y2="198" stroke="#E6DFD2" stroke-width="1"/>
+
+  <!-- 第 3 行：已勾选 健康 -->
+  <rect x="36" y="210" width="20" height="20" rx="4" fill="#2F6B5F"/>
+  <path d="M40 220 L44 224 L52 215" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="82" y="225" font-size="13" font-weight="700" fill="#2B2A28">健康</text>
+  <g transform="translate(0,88)">
+    <path d="M262 135 L273 124 L277 128 L266 139 L261 140 Z" fill="none" stroke="#6F6B63" stroke-width="1.6"/>
+    <line x1="271" y1="126" x2="275" y2="130" stroke="#6F6B63" stroke-width="1.6"/>
+    <rect x="304" y="126" width="12" height="14" rx="2" fill="none" stroke="#A33939" stroke-width="1.6"/>
+    <line x1="302" y1="124" x2="318" y2="124" stroke="#A33939" stroke-width="1.6"/>
+    <line x1="308" y1="122" x2="312" y2="122" stroke="#A33939" stroke-width="1.6"/>
+  </g>
+  <line x1="32" y1="242" x2="328" y2="242" stroke="#E6DFD2" stroke-width="1"/>
+
+  <!-- 底部操作 -->
+  <text x="34" y="296" font-size="12.5" font-weight="700" fill="#2F6B5F">新建标签</text>
+  <circle cx="108" cy="291" r="8" fill="#C0703A"/>
+  <text x="108" y="295" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+  <rect x="272" y="278" width="58" height="30" rx="15" fill="#2F6B5F"/>
+  <text x="301" y="298" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">完成</text>
+
+  <text x="18" y="356" font-size="12" fill="#6F6B63">① 勾选标签（可多选）　② 铅笔改名</text>
+  <text x="18" y="378" font-size="12" fill="#6F6B63">③ 垃圾桶删除：只解除关联，记录保留</text>
+  <text x="18" y="400" font-size="12" fill="#6F6B63">④ 新建标签：留空有提示，同名不重复建</text>
+</svg>

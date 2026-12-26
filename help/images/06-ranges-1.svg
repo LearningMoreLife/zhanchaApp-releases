@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 536" width="100%" style="display:block;width:100%;height:auto" role="img" aria-label="轮相查阅：按编号直查与按范围名搜索示意" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">
+  <rect x="0" y="0" width="360" height="536" fill="#F7F4EE"/>
+
+  <text x="20" y="26" font-size="14" font-weight="600" fill="#2B2A28">轮相查阅：按编号直查、按内容或范围名搜索</text>
+  <text x="20" y="47" font-size="12" fill="#6F6B63">纯数字按编号查，文字按内容或范围名查</text>
+
+  <!-- 搜索：62 -->
+  <rect x="20" y="60" width="320" height="36" rx="10" fill="#FFFFFF" stroke="#DAD4C7" stroke-width="1.2"/>
+  <circle cx="40" cy="77" r="5.5" fill="none" stroke="#8C877C" stroke-width="1.6"/>
+  <line x1="44" y1="81" x2="48" y2="85" stroke="#8C877C" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="56" y="82.5" font-size="14" fill="#2B2A28">62</text>
+  <circle cx="322" cy="78" r="8" fill="#EFECE5"/>
+  <text x="322" y="82" font-size="11" fill="#6F6B63" text-anchor="middle">×</text>
+
+  <!-- 直查卡 -->
+  <rect x="20" y="104" width="320" height="152" rx="14" fill="#FFFFFF" stroke="#DAD4C7" stroke-width="1.2"/>
+  <circle cx="60" cy="148" r="26" fill="#2F6B5F"/>
+  <text x="60" y="156" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">62</text>
+  <text x="98" y="144" font-size="18" font-weight="700" fill="#2B2A28">所观人心怀恚</text>
+
+  <text x="98" y="166" font-size="11.5" fill="#6F6B63">生活 ·</text>
+  <rect x="136" y="151" width="92" height="22" rx="11" fill="#2F6B5F" fill-opacity="0.10"/>
+  <text x="144" y="166" font-size="11" fill="#2F6B5F">所观人（心） ›</text>
+
+  <text x="98" y="203" font-size="11.5" fill="#6F6B63">同属这个范围</text>
+  <rect x="174" y="186" width="32" height="22" rx="6" fill="#2F6B5F" fill-opacity="0.08"/>
+  <text x="190" y="201" font-size="11.5" font-weight="600" fill="#2F6B5F" text-anchor="middle">65</text>
+  <rect x="212" y="186" width="32" height="22" rx="6" fill="#2F6B5F" fill-opacity="0.08"/>
+  <text x="228" y="201" font-size="11.5" font-weight="600" fill="#2F6B5F" text-anchor="middle">85</text>
+
+  <line x1="36" y1="220" x2="324" y2="220" stroke="#ECE7DB"/>
+
+  <circle cx="46" cy="237" r="6" fill="none" stroke="#8C877C" stroke-width="1.3"/>
+  <path d="M46 234 V237 L48.5 238.5" fill="none" stroke="#8C877C" stroke-width="1.2" stroke-linecap="round"/>
+  <text x="60" y="241" font-size="11.5" fill="#6F6B63">记录里掷到过 3 次 · 最近 11-30</text>
+  <path d="M314 233 l4 4 l-4 4" fill="none" stroke="#8C877C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 编号里也含 62 -->
+  <text x="24" y="276" font-size="12" fill="#6F6B63">编号里也含 62 的另外 1 条</text>
+  <path d="M310 270 l4 4 l4 -4" fill="none" stroke="#8C877C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 搜索：所向医 -->
+  <rect x="20" y="292" width="320" height="36" rx="10" fill="#FFFFFF" stroke="#DAD4C7" stroke-width="1.2"/>
+  <circle cx="40" cy="309" r="5.5" fill="none" stroke="#8C877C" stroke-width="1.6"/>
+  <line x1="44" y1="313" x2="48" y2="317" stroke="#8C877C" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="56" y="314.5" font-size="14" fill="#2B2A28">所向医</text>
+  <circle cx="322" cy="310" r="8" fill="#EFECE5"/>
+  <text x="322" y="314" font-size="11" fill="#6F6B63" text-anchor="middle">×</text>
+
+  <text x="20" y="350" font-size="12" fill="#6F6B63">找到 2 条</text>
+  <text x="20" y="367" font-size="11.5" fill="#6F6B63">含范围：所向医</text>
+
+  <!-- 结果一 -->
+  <rect x="20" y="378" width="44" height="28" rx="6" fill="#2F6B5F" fill-opacity="0.10"/>
+  <text x="42" y="397" font-size="12.5" font-weight="600" fill="#2F6B5F" text-anchor="middle">153</text>
+  <text x="74" y="397" font-size="14.5" fill="#2B2A28">观所患向医堪能治</text>
+
+  <line x1="20" y1="414" x2="340" y2="414" stroke="#ECE7DB"/>
+
+  <!-- 结果二 -->
+  <rect x="20" y="422" width="44" height="28" rx="6" fill="#2F6B5F" fill-opacity="0.10"/>
+  <text x="42" y="441" font-size="12.5" font-weight="600" fill="#2F6B5F" text-anchor="middle">157</text>
+  <text x="74" y="441" font-size="14.5" fill="#2B2A28"><tspan fill="#2F6B5F" font-weight="700">所向医</tspan>不能治</text>
+
+  <!-- 图例 -->
+  <circle cx="28" cy="478" r="9" fill="#C0703A"/>
+  <text x="28" y="482" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="42" y="482" font-size="12" fill="#4A463F">直查卡：编号、开示语、分组、范围标签与记录次数</text>
+
+  <circle cx="28" cy="499" r="9" fill="#C0703A"/>
+  <text x="28" y="503" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="42" y="503" font-size="12" fill="#4A463F">「同属这个范围」：点邻近编号直接换成那一号</text>
+
+  <circle cx="28" cy="520" r="9" fill="#C0703A"/>
+  <text x="28" y="524" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="42" y="524" font-size="12" fill="#4A463F">按范围名搜：把这范围下的轮相一起带出来</text>
+</svg>

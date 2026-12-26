@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#faf8f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16181a" media="(prefers-color-scheme: dark)">
+<meta name="description" content="掷轮计数：从首页进入掷轮计数，记下三掷并看懂轮相范围提示。">
+<meta name="format-detection" content="telephone=no">
+<title>掷轮计数 · 占察计数助手 使用帮助</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='9' fill='none' stroke='%2333636b' stroke-width='1.8'/%3E%3Ccircle cx='12' cy='7.2' r='1.8' fill='%2333636b'/%3E%3Ccircle cx='16.2' cy='14.6' r='1.8' fill='%2333636b'/%3E%3Ccircle cx='7.8' cy='14.6' r='1.8' fill='%2333636b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="page-doc">
+
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+
+    <a class="brand" href="index.html" aria-label="占察计数助手 · 使用帮助 首页">
+      <svg class="brand-mark" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+        <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/>
+        <circle cx="12" cy="7.2" r="1.7" fill="currentColor"/>
+        <circle cx="16.2" cy="14.6" r="1.7" fill="currentColor"/>
+        <circle cx="7.8" cy="14.6" r="1.7" fill="currentColor"/>
+      </svg>
+      <span class="brand-name">占察计数助手</span>
+      <span class="brand-sub">使用帮助</span>
+    </a>
+
+    <details class="m-toc">
+      <summary class="m-toc-btn" aria-label="打开或收起目录">
+        <span class="m-menu" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>目录</span>
+      </summary>
+      <div class="m-toc-panel">
+        <nav aria-label="帮助目录（手机）">
+<a class="toc-home" href="index.html">
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M9.5 3.5 5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            全部目录 · 12 篇
+          </a>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">一</span>上手<span class="tc">01–03</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="01-intro.html"><span class="no">01</span><span class="tt">开始之前</span></a></li>
+              <li><a class="toc-item" href="02-counting.html" aria-current="page"><span class="no">02</span><span class="tt">掷轮计数</span></a></li>
+              <li><a class="toc-item" href="03-draft.html"><span class="no">03</span><span class="tt">暂存草稿</span></a></li>
+            </ul>
+          </div>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">二</span>记录与轮相<span class="tc">04–06</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="04-records.html"><span class="no">04</span><span class="tt">占察记录</span></a></li>
+              <li><a class="toc-item" href="05-tags-events.html"><span class="no">05</span><span class="tt">标签与事件</span></a></li>
+              <li><a class="toc-item" href="06-ranges.html"><span class="no">06</span><span class="tt">轮相与范围</span></a></li>
+            </ul>
+          </div>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">三</span>计数与整理<span class="tc">07–10</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="07-n-counter.html"><span class="no">07</span><span class="tt">N 计数器</span></a></li>
+              <li><a class="toc-item" href="08-overlay.html"><span class="no">08</span><span class="tt">小窗计数</span></a></li>
+              <li><a class="toc-item" href="09-share-export.html"><span class="no">09</span><span class="tt">分享与导出</span></a></li>
+              <li><a class="toc-item" href="10-backup.html"><span class="no">10</span><span class="tt">备份与恢复</span></a></li>
+            </ul>
+          </div>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">四</span>设置与排障<span class="tc">11–12</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="11-settings-update.html"><span class="no">11</span><span class="tt">设置与更新</span></a></li>
+              <li><a class="toc-item" href="12-faq.html"><span class="no">12</span><span class="tt">常见问题</span></a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </details>
+
+    <span class="m-title">掷轮计数</span>
+    <a class="m-home-link" href="index.html">首页</a>
+
+    <nav class="top-links" aria-label="站点链接">
+      <a class="top-link" href="index.html">帮助首页</a>
+      <a class="top-dl" href="https://learningmorelife.github.io/zhanchaApp-releases/">下载 App</a>
+    </nav>
+  </div>
+</header>
+
+<div class="doc-layout">
+
+  <aside class="side">
+    <nav class="toc" aria-label="帮助目录（侧栏）">
+<a class="toc-home" href="index.html">
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M9.5 3.5 5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            全部目录
+          </a>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">一</span>上手<span class="tc">01–03</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="01-intro.html"><span class="no">01</span><span class="tt">开始之前</span></a></li>
+              <li><a class="toc-item" href="02-counting.html" aria-current="page"><span class="no">02</span><span class="tt">掷轮计数</span></a></li>
+              <li><a class="toc-item" href="03-draft.html"><span class="no">03</span><span class="tt">暂存草稿</span></a></li>
+            </ul>
+          </div>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">二</span>记录与轮相<span class="tc">04–06</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="04-records.html"><span class="no">04</span><span class="tt">占察记录</span></a></li>
+              <li><a class="toc-item" href="05-tags-events.html"><span class="no">05</span><span class="tt">标签与事件</span></a></li>
+              <li><a class="toc-item" href="06-ranges.html"><span class="no">06</span><span class="tt">轮相与范围</span></a></li>
+            </ul>
+          </div>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">三</span>计数与整理<span class="tc">07–10</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="07-n-counter.html"><span class="no">07</span><span class="tt">N 计数器</span></a></li>
+              <li><a class="toc-item" href="08-overlay.html"><span class="no">08</span><span class="tt">小窗计数</span></a></li>
+              <li><a class="toc-item" href="09-share-export.html"><span class="no">09</span><span class="tt">分享与导出</span></a></li>
+              <li><a class="toc-item" href="10-backup.html"><span class="no">10</span><span class="tt">备份与恢复</span></a></li>
+            </ul>
+          </div>
+          <div class="toc-group">
+            <p class="toc-label"><span class="tn" aria-hidden="true">四</span>设置与排障<span class="tc">11–12</span></p>
+            <ul class="toc-list">
+              <li><a class="toc-item" href="11-settings-update.html"><span class="no">11</span><span class="tt">设置与更新</span></a></li>
+              <li><a class="toc-item" href="12-faq.html"><span class="no">12</span><span class="tt">常见问题</span></a></li>
+            </ul>
+          </div>
+    </nav>
+  </aside>
+
+  <main class="doc-main" id="main">
+    <article class="doc">
+
+      <header class="doc-head">
+        <p class="eyebrow">第 2 篇 · 共 12 篇</p>
+        <h1>掷轮计数</h1>
+        <p class="doc-summary">从首页进入掷轮计数，记下三掷并看懂轮相范围提示</p>
+        <p class="doc-meta">
+          <span>约 3 分钟</span>
+          <span>8 个小节</span>
+          <span>配图 3 张</span>
+        </p>
+      </header>
+
+      <div class="prose">
+<p>掷轮计数页记下每一把的三掷，算出轮相号，并提示是否命中范围。</p>
+<h2 id="sec-1">从首页进入</h2>
+<ol class="steps">
+<li>点首页<strong>「开始占察」</strong>卡片；卡片上的「范围选择」或数字是当前范围，点它可先选范围。</li>
+<li>进入「占察计数」页：顶部状态行显示「第1把：0+0+0=0」，中间三块数字键各记一掷，底部是「上一把」「重置本把」「查看轮相」「下一把」。</li>
+</ol>
+<figure class="figure"><img src="images/02-counting-1.svg" width="360" height="758" alt="从首页进入掷轮计数"><figcaption><span class="fig-no">图 1</span>从首页进入掷轮计数</figcaption></figure>
+<h2 id="sec-2">记录每一掷</h2>
+<p>默认每组三个数字键；在「设置 → 占察」打开「显示每枚木轮的空白面」后，每组末尾多一个「空」键，并要求每一掷六组都记录。</p>
+<p>每掷六枚木轮，每枚三个面，一组三个数字（1–3、4–6……16–18）。</p>
+<ol class="steps">
+<li>数字在哪组就点哪组；默认情况下，同组点别的会换过去，再点一次取消。</li>
+<li>六组可同时按，这一掷的数就是所按之和，自动进顶部算式。</li>
+<li>三掷记好后，「和」就是轮相号；点<strong>「查看轮相」</strong>，顶栏标题变成轮相名。</li>
+</ol>
+<figure class="figure"><img src="images/02-counting-2.svg" width="360" height="524" alt="三掷怎么记与查看轮相"><figcaption><span class="fig-no">图 2</span>三掷怎么记与查看轮相</figcaption></figure>
+<aside class="callout" role="note"><span class="callout-mark" aria-hidden="true">注</span><p>改了任一掷的数字，轮相名会消失，要重新点「查看轮相」。</p></aside>
+<h2 id="sec-3">把数是什么</h2>
+<p>三掷合起来是一把，顶部「第N把」就是把数。</p>
+<ul class="bullets">
+<li>不满意或想跳过就点<strong>「下一把」</strong>；没按数字也能点，空把也占一个把数。</li>
+<li><strong>「上一把」</strong>最多退回前两把，数字和轮相原样恢复。</li>
+<li>保存时「把数」默认当前把数，可改。</li>
+</ul>
+<h2 id="sec-4">轮相范围与命中提示</h2>
+<ol class="steps">
+<li>点状态行右端的<strong>「范围选择」</strong>（选过后显示如「90-98」），或点右上角「更多」→「轮相范围」。</li>
+<li>点一条范围（如「有所求」90-98）即生效并返回；点「不使用范围」只显示和。</li>
+<li>没有合适的，点右下角「新增范围」，填名称（可留空）和目标数字，如 <code>90-98</code>、<code>62,65,85</code>。</li>
+</ol>
+<p>选了范围后，状态行随和变色：</p>
+<ul class="bullets">
+<li><strong class="state ok">绿色「在范围内」</strong>：正好落在目标里。</li>
+<li><strong class="state warn">黄色「还差 N」</strong>：离下一个目标数还差 N。</li>
+<li><strong class="state over">红色「超出 N」</strong>：高过最大目标数，不会命中。</li>
+</ul>
+<figure class="figure"><img src="images/02-counting-3.svg" width="360" height="426" alt="范围命中提示的四种状态"><figcaption><span class="fig-no">图 3</span>范围命中提示的四种状态</figcaption></figure>
+<aside class="callout" role="note"><span class="callout-mark" aria-hidden="true">注</span><p>没按数字或没设范围时，状态行不变色。散点目标（如 62、65、85）掷出中间数显示黄色「还差」，不是红色「超出」。</p></aside>
+<h2 id="sec-5">填写问题</h2>
+<ol class="steps">
+<li>点问题栏的<strong>「点击输入要问的问题」</strong>。</li>
+<li>填写后点「确定」；点「取消」不改动。</li>
+<li>已选范围时，可点「添加“请菩萨以90-98轮相开示”」补到问题末尾，再点一次撤销。</li>
+</ol>
+<aside class="callout" role="note"><span class="callout-mark" aria-hidden="true">注</span><p>问题较长时只显示固定行数（默认 2 行），可滑动查看。</p></aside>
+<h2 id="sec-6">清空或重来</h2>
+<ul class="bullets">
+<li>记错这一把：点「重置本把」清空当前三掷，按钮变成「撤销重置」，再点可恢复。</li>
+<li>整场重来：点「更多」→「开始新的占察」并确认「清空重来」；把数回到第 1 把，数字和问题清空，范围提示结束，范围仍在列表。</li>
+</ul>
+<h2 id="sec-7">其他内容</h2>
+<ul class="bullets">
+<li>顶栏右侧还有「存草稿」「保存」和「更多」；「存草稿」见「暂存草稿」，「保存」见「占察记录」。</li>
+<li>首页右上角设置 →「占察」里还有「显示按钮中间的竖线」「点击数字键时震动」「选中数字后锁定同组其它数字」「显示每枚木轮的空白面」「进入占察页时沿用上次的范围」。</li>
+</ul>
+<h2 id="sec-8">常见小问题</h2>
+<div class="qa"><p class="qa-q"><span class="qa-mark" aria-hidden="true">问</span><span>选了范围，状态行怎么还是灰色？</span></p><p class="qa-a"><span class="qa-mark qa-mark-a" aria-hidden="true">答</span><span>还没按数字；和大于 0 才会着色。</span></p></div>
+      </div>
+
+      <div class="pager-wrap">
+        <nav class="pager" aria-label="上一篇与下一篇">
+          <a class="pager-link pager-prev" href="01-intro.html">
+            <span class="pager-dir">
+              <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M9.5 3.5 5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              上一篇
+            </span>
+            <span class="pager-title">开始之前</span>
+          </a>
+          <a class="pager-link pager-next" href="03-draft.html">
+            <span class="pager-dir">
+              下一篇
+              <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M6.5 3.5 11 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="pager-title">暂存草稿</span>
+          </a>
+        </nav>
+        <p class="back-home">
+          <a class="link-quiet" href="index.html">查看全部 12 篇目录</a>
+        </p>
+      </div>
+
+    </article>
+  </main>
+
+  <aside class="rail">
+    <nav aria-label="本页目录">
+      <p class="rail-title">本页</p>
+      <ul class="rail-list">
+        <li><a href="#sec-1">从首页进入</a></li>
+        <li><a href="#sec-2">记录每一掷</a></li>
+        <li><a href="#sec-3">把数是什么</a></li>
+        <li><a href="#sec-4">轮相范围与命中提示</a></li>
+        <li><a href="#sec-5">填写问题</a></li>
+        <li><a href="#sec-6">清空或重来</a></li>
+        <li><a href="#sec-7">其他内容</a></li>
+        <li><a href="#sec-8">常见小问题</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="foot-brand">
+      <svg class="brand-mark" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+        <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/>
+        <circle cx="12" cy="7.2" r="1.7" fill="currentColor"/>
+        <circle cx="16.2" cy="14.6" r="1.7" fill="currentColor"/>
+        <circle cx="7.8" cy="14.6" r="1.7" fill="currentColor"/>
+      </svg>
+      占察计数助手 <span>· 使用帮助</span>
+    </p>
+    <a class="foot-dl" href="https://learningmorelife.github.io/zhanchaApp-releases/">
+      <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M9.5 3.5 5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      返回下载页
+    </a>
+    <p class="foot-note">数据只保存在本机 · 无需登录 · 不收集个人信息</p>
+  </div>
+</footer>
+
+</body>
+</html>
